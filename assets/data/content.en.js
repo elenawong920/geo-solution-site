@@ -13324,7 +13324,7 @@ window.SITE_DATA_EN = {
       "sections": [
         {
           "type": "hero",
-          "kicker": "Rednote · Diandian AI entry",
+          "kicker": "Rednote Diandian · AI decision entry",
           "title": [
             "Win the New",
             "AI Decision Entry"
