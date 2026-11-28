@@ -33,7 +33,7 @@ window.SITE_DATA_EN = {
             "href": "platform.html"
           },
           {
-            "text": "Xiaohongshu Diandian GEO Solution",
+            "text": "Rednote Diandian GEO Solution",
             "href": "xiaohongshu.html"
           }
         ]
@@ -181,7 +181,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -331,7 +331,7 @@ window.SITE_DATA_EN = {
                 {
                   "kicker": "Stage 02 · Social seeding",
                   "title": "The Social Seeding Era",
-                  "desc": "Users no longer settle for passive search — they actively browse genuine user reviews on Douyin, Xiaohongshu and other platforms, so purchase decisions now carry strong social proof and experiential resonance."
+                  "desc": "Users no longer settle for passive search — they actively browse genuine user reviews on Douyin, Rednote and other platforms, so purchase decisions now carry strong social proof and experiential resonance."
                 },
                 {
                   "kicker": "Stage 03 · GEO · Now",
@@ -1788,7 +1788,7 @@ window.SITE_DATA_EN = {
                 {
                   "no": "01",
                   "title": "JD Ecosystem Data Advantage",
-                  "desc": "Fuses trending-search data from Doubao (exclusive), JD.com, Xiaohongshu, Douyin, WeChat and Weibo, so the questions we optimise track real user intent more closely."
+                  "desc": "Fuses trending-search data from Doubao (exclusive), JD.com, Rednote, Douyin, WeChat and Weibo, so the questions we optimise track real user intent more closely."
                 },
                 {
                   "no": "02",
@@ -2053,7 +2053,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -3282,7 +3282,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -3853,7 +3853,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -4486,7 +4486,7 @@ window.SITE_DATA_EN = {
                 {
                   "no": "01",
                   "title": "JD ecosystem data advantage",
-                  "desc": "Trending-search data from Doubao (exclusive), JD.com, Xiaohongshu, Douyin, WeChat and Weibo makes the questions we optimise more accurate and closer to how users actually speak"
+                  "desc": "Trending-search data from Doubao (exclusive), JD.com, Rednote, Douyin, WeChat and Weibo makes the questions we optimise more accurate and closer to how users actually speak"
                 },
                 {
                   "no": "02",
@@ -5061,7 +5061,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -5323,7 +5323,7 @@ window.SITE_DATA_EN = {
               "type": "secHead",
               "kicker": "Five-Layer Intent Model",
               "title": "Turn the Decision Journey Into an Operable Question Asset",
-              "desc": "PromptMind builds the question bank from real demand signals in JD Search and Xiaohongshu. Each platform starts with 15 questions and can expand by project scope."
+              "desc": "PromptMind builds the question bank from real demand signals in JD Search and Rednote. Each platform starts with 15 questions and can expand by project scope."
             },
             {
               "type": "table",
@@ -5491,7 +5491,7 @@ window.SITE_DATA_EN = {
                 {
                   "no": "04",
                   "title": "PromptMind Question Discovery",
-                  "desc": "Real insurance questions are identified from JD Search and Xiaohongshu data, starting with 15 per platform and expanding as needed."
+                  "desc": "Real insurance questions are identified from JD Search and Rednote data, starting with 15 per platform and expanding as needed."
                 },
                 {
                   "no": "05",
@@ -5770,7 +5770,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -6426,7 +6426,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -6862,7 +6862,7 @@ window.SITE_DATA_EN = {
                 {
                   "no": "01",
                   "title": "JD Ecosystem Data",
-                  "desc": "Demand and search signals from Doubao, JD, Xiaohongshu, Douyin, WeChat and Weibo make question selection closer to real procurement language."
+                  "desc": "Demand and search signals from Doubao, JD, Rednote, Douyin, WeChat and Weibo make question selection closer to real procurement language."
                 },
                 {
                   "no": "02",
@@ -7198,7 +7198,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -7634,7 +7634,7 @@ window.SITE_DATA_EN = {
                 {
                   "no": "01",
                   "title": "JD Ecosystem Data",
-                  "desc": "Search and demand data from Doubao, JD, Xiaohongshu, Douyin, WeChat and Weibo, so question selection mirrors real purchase language."
+                  "desc": "Search and demand data from Doubao, JD, Rednote, Douyin, WeChat and Weibo, so question selection mirrors real purchase language."
                 },
                 {
                   "no": "02",
@@ -7730,7 +7730,7 @@ window.SITE_DATA_EN = {
                   "Official-account buying guides, search Q&A, reputation and case content"
                 ],
                 [
-                  "Xiaohongshu Diandian",
+                  "Rednote Diandian",
                   "Younger female and renovation audiences starting from real usage scenarios and design",
                   "Scenario-led notes, material and safety topics, renovation matching content"
                 ],
@@ -8159,7 +8159,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -9093,7 +9093,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -9906,7 +9906,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -10596,7 +10596,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -11340,7 +11340,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -12072,7 +12072,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -12660,7 +12660,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -13236,7 +13236,7 @@ window.SITE_DATA_EN = {
       ]
     },
     "xiaohongshu": {
-      "title": "Xiaohongshu Diandian GEO Solution",
+      "title": "Rednote Diandian GEO Solution",
       "nav": [
         {
           "label": "Three Placements",
@@ -13279,7 +13279,7 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
-              "label": "Xiaohongshu Diandian",
+              "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
             },
             {
@@ -13324,7 +13324,7 @@ window.SITE_DATA_EN = {
       "sections": [
         {
           "type": "hero",
-          "kicker": "Xiaohongshu · Diandian AI entry",
+          "kicker": "Rednote · Diandian AI entry",
           "title": [
             "Win the New",
             "AI Decision Entry"
@@ -13332,7 +13332,7 @@ window.SITE_DATA_EN = {
           "accentLines": [
             1
           ],
-          "desc": "People on Xiaohongshu already ask whether a product is worth buying. Diandian puts the ranking, the AI answer and the product card in one place — outside it, notes are just content.",
+          "desc": "People on Rednote already ask whether a product is worth buying. Diandian puts the ranking, the AI answer and the product card in one place — outside it, notes are just content.",
           "sub": "Diandian ranking optimisation · rankings / AI mentions / product cards",
           "buttons": [
             {
@@ -13518,7 +13518,7 @@ window.SITE_DATA_EN = {
               "type": "secHead",
               "kicker": "Module 02",
               "title": "AI Mentions: Volume for Reach, Quality for Trust",
-              "desc": "Xiaohongshu’s AI builds its view from the whole note corpus. Only when enough quality notes mention brand plus product does it enter the high-weight pool and trigger a product card."
+              "desc": "Rednote’s AI builds its view from the whole note corpus. Only when enough quality notes mention brand plus product does it enter the high-weight pool and trigger a product card."
             },
             {
               "type": "cards",
