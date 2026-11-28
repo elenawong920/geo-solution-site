@@ -28,7 +28,7 @@
 | 教育培训行业方案 | `education.html` | 高校 / 留学语培 / K12 素质教育 / 职业考证（线下可见 + 线上承接） |
 | 本地生活行业方案 | `local.html` | 家政 / 洗衣 / 家电清洗维修 / 外卖（四维提问图谱 + 日级监测） |
 | 快消品行业方案 | `fmcg.html` | 母婴 / 节庆礼盒 / 常温乳品（把口语与体感翻译成可引用事实） |
-| 小红书点点优化 | `xiaohongshu.html` | 平台专页：三大排名位、四大机会、三个优化模块（榜单 / AI 提及 / 商品卡） |
+| 小红书点点 GEO 解决方案 | `xiaohongshu.html` | 平台专页：三大排名位、四大机会、三个优化模块（榜单 / AI 提及 / 商品卡） |
 | 金融保险行业方案 | `insurance.html` | 保险行业 GEO 通用方案 202608 + 消费金融适用方案与实证案例 |
 | 文化旅游行业方案 | `tourism.html` | 京东科技 GEO 对外介绍版【文旅】含案例 20261009 |
 | 工业品与 B2B 采购方案 | `industrial.html` | 京东科技 GEO 工业品行业方案 1028（京东工业） |
@@ -122,7 +122,7 @@ geo-site/
 ├── education.html              教育培训行业方案页
 ├── local.html                  本地生活行业方案页
 ├── fmcg.html                   快消品行业方案页
-├── xiaohongshu.html            小红书点点优化页
+├── xiaohongshu.html            小红书点点 GEO 解决方案
 ├── insurance.html              金融保险行业方案页（保险 + 消费金融）
 ├── tourism.html                文化旅游行业方案页
 ├── industrial.html             工业品与 B2B 采购方案页

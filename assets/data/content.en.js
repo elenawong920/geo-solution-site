@@ -33,7 +33,7 @@ window.SITE_DATA_EN = {
             "href": "platform.html"
           },
           {
-            "text": "Xiaohongshu Diandian",
+            "text": "Xiaohongshu Diandian GEO Solution",
             "href": "xiaohongshu.html"
           }
         ]
@@ -13236,7 +13236,7 @@ window.SITE_DATA_EN = {
       ]
     },
     "xiaohongshu": {
-      "title": "Xiaohongshu Diandian",
+      "title": "Xiaohongshu Diandian GEO Solution",
       "nav": [
         {
           "label": "Three Placements",

@@ -33,7 +33,7 @@ window.SITE_DATA = {
             "href": "platform.html"
           },
           {
-            "text": "小红书点点优化",
+            "text": "小红书点点 GEO 解决方案",
             "href": "xiaohongshu.html"
           }
         ]
@@ -13236,7 +13236,7 @@ window.SITE_DATA = {
       ]
     },
     "xiaohongshu": {
-      "title": "小红书点点优化",
+      "title": "小红书点点 GEO 解决方案",
       "nav": [
         {
           "label": "三大排名",
