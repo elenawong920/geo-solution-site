@@ -33,7 +33,7 @@ window.SITE_DATA = {
             "href": "platform.html"
           },
           {
-            "text": "小红书点点 GEO 解决方案",
+            "text": "红书点点 GEO 解决方案",
             "href": "xiaohongshu.html"
           }
         ]
@@ -181,7 +181,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -2053,7 +2053,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -3282,7 +3282,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -3853,7 +3853,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -5061,7 +5061,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -5770,7 +5770,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -6426,7 +6426,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -7198,7 +7198,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -8159,7 +8159,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -9093,7 +9093,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -9906,7 +9906,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -10596,7 +10596,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -11340,7 +11340,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -12072,7 +12072,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -12660,7 +12660,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -13236,7 +13236,7 @@ window.SITE_DATA = {
       ]
     },
     "xiaohongshu": {
-      "title": "小红书点点 GEO 解决方案",
+      "title": "红书点点 GEO 解决方案",
       "nav": [
         {
           "label": "三大排名",
@@ -13259,6 +13259,10 @@ window.SITE_DATA = {
           "href": "#fit"
         },
         {
+          "label": "交付流程",
+          "href": "#process"
+        },
+        {
           "label": "解决方案",
           "href": "#",
           "menu": [
@@ -13275,7 +13279,7 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
-              "label": "小红书点点",
+              "label": "红书点点",
               "href": "xiaohongshu.html"
             },
             {
@@ -13320,7 +13324,7 @@ window.SITE_DATA = {
       "sections": [
         {
           "type": "hero",
-          "kicker": "小红书 · 点点 AI 决策入口",
+          "kicker": "红书点点 · AI 决策入口",
           "title": [
             "抢占小红书",
             "AI 决策新入口"
@@ -13329,7 +13333,7 @@ window.SITE_DATA = {
             1
           ],
           "desc": "小红书里已经有人在问「这个产品值得入手吗」。点点把榜单、AI 答案和商品卡放在同一个入口——不在里面，笔记做得再多，也只是内容。",
-          "sub": "小红书点点排名优化 · 榜单 / AI 提及 / 商品卡三条线",
+          "sub": "红书点点排名优化 · 榜单 / AI 提及 / 商品卡三条线",
           "buttons": [
             {
               "label": "三大排名位",
@@ -13699,6 +13703,125 @@ window.SITE_DATA = {
               "type": "notice",
               "title": "边界说清楚",
               "desc": "点点的分发由平台算法与内容生态共同决定，我们能做的是提高被收录、被提及与被推荐的概率，并把过程做成可监测的数据；不承诺具体名次——任何承诺具体排名的说法都不成立。"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "process",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "交付流程",
+              "title": "六个步骤，每一步都有交付物",
+              "desc": "整段服务分三个阶段、六个步骤。标准节奏下，从填表到第一轮内容上线约三到四周；实际排期以服务方案与合同约定为准。"
+            },
+            {
+              "type": "flow",
+              "items": [
+                {
+                  "no": "阶段 A",
+                  "title": "摸底与规划",
+                  "desc": "需求沟通 ① → 诊断与关键词规划 ②"
+                },
+                {
+                  "no": "阶段 B",
+                  "title": "定案与执行",
+                  "desc": "方案确认 ③ → 内容生产与排名优化 ④"
+                },
+                {
+                  "no": "阶段 C",
+                  "title": "监测与优化",
+                  "desc": "排名监测看板 ⑤ → 复盘与持续迭代 ⑥"
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "步骤",
+                "我们做什么",
+                "您会拿到",
+                "大致周期"
+              ],
+              "rows": [
+                [
+                  "① 需求沟通与填报",
+                  "按目标发对应需求表（品牌 6 项 / 品类 3 项），教怎么填并帮您过一遍，缺什么直接说",
+                  "填好的需求表 + 信息缺口清单",
+                  "1–2 天"
+                ],
+                [
+                  "② 诊断与关键词规划",
+                  "结合站内近 30 天热搜词，把词分成核心 / 品类 / 痛点 / 场景四类；逐词看榜单、AI 提及与商品卡现状，锁定第一批优化词",
+                  "关键词清单 + 指标现状诊断",
+                  "2–3 天"
+                ],
+                [
+                  "③ 方案确认与立项",
+                  "按热度、竞争度与优先级圈出第一批词，明确主攻排名还是 AI 提及，出执行方案与报价",
+                  "优化词清单 + 执行方案 + 合同 + 立项确认",
+                  "5–7 天"
+                ],
+                [
+                  "④ 内容生产与排名优化",
+                  "产出合规笔记（品牌名 / 产品全称 / 核心卖点写全），做互动拉权重，多账号多场景铺样本，按真实提问做定向优化",
+                  "笔记内容包 + 发布记录 + 优化动作清单",
+                  "进入执行后 3–5 天起"
+                ],
+                [
+                  "⑤ 排名监测看板",
+                  "每周盯一遍：目标词下排第几、AI 提没提、商品卡展示如何；掉词就回头查原因",
+                  "每周简报 + GEO 看板",
+                  "每周"
+                ],
+                [
+                  "⑥ 复盘与持续迭代",
+                  "每月看目标达成，调整关键词优先级与下阶段内容方向；异常（排名下跌、AI 不再提及）及时排查",
+                  "月度复盘报告 + 下月动作清单",
+                  "每月末"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "「您这边」要做的事很少：填表、确认信息与口径、给一下后台查看权限或导数据。其余由交付团队推进。"
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "准备与启动",
+                  "title": "需求表 · 缺口清单 · 执行方案 · 合同 · 立项确认",
+                  "desc": "",
+                  "list": []
+                },
+                {
+                  "no": "诊断与规划",
+                  "title": "关键词清单 · 指标现状诊断 · 优化词清单",
+                  "desc": "",
+                  "list": []
+                },
+                {
+                  "no": "内容与优化",
+                  "title": "笔记内容包 · 发布记录 · 优化动作清单",
+                  "desc": "",
+                  "list": []
+                },
+                {
+                  "no": "监测与优化",
+                  "title": "每周简报 · 月度复盘报告 · 优化动作清单",
+                  "desc": "",
+                  "list": []
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "三件事请您留意",
+              "desc": "① 先选服务项再填表：品牌表 6 项、品类表 3 项，认准颜色表头；黑色表头的通用信息越全，诊断越准。② 商品信息给全：商品名带 SKU，做商品排名的附上详情页链接；品牌名唯一、多品牌分行。③ 商品卡的前提在您这边：商品有无基础销量与评价、AI 内容与笔记对品牌的定义是否一致、词根本身是否带商品卡位——这三条不成立，AI 弹不出卡片。"
             }
           ]
         }

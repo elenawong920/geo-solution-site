@@ -13259,6 +13259,10 @@ window.SITE_DATA_EN = {
           "href": "#fit"
         },
         {
+          "label": "Process",
+          "href": "#process"
+        },
+        {
           "label": "Solutions",
           "href": "#",
           "menu": [
@@ -13699,6 +13703,125 @@ window.SITE_DATA_EN = {
               "type": "notice",
               "title": "Be clear on the boundary",
               "desc": "Distribution is decided by platform algorithms and the content ecosystem together. What we can do is raise the probability of being indexed, mentioned and recommended, and make the process measurable. We do not promise a specific position — anyone who does is overstating it."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "process",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Delivery Process",
+              "title": "Six Steps, a Deliverable at Each One",
+              "desc": "The engagement runs in three phases and six steps. Under the standard rhythm it takes about three to four weeks from intake to the first content going live; actual scheduling follows the agreed service plan and contract."
+            },
+            {
+              "type": "flow",
+              "items": [
+                {
+                  "no": "Phase A",
+                  "title": "Scope and plan",
+                  "desc": "Intake ① → diagnosis and keyword planning ②"
+                },
+                {
+                  "no": "Phase B",
+                  "title": "Decide and execute",
+                  "desc": "Plan sign-off ③ → content and ranking work ④"
+                },
+                {
+                  "no": "Phase C",
+                  "title": "Monitor and optimise",
+                  "desc": "Ranking dashboard ⑤ → monthly review ⑥"
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "Step",
+                "What we do",
+                "What you receive",
+                "Typical duration"
+              ],
+              "rows": [
+                [
+                  "① Intake",
+                  "Send the right request form (brand: 6 items / category: 3), show how to fill it, review it and flag gaps",
+                  "Completed form + gap list",
+                  "1–2 days"
+                ],
+                [
+                  "② Diagnosis and keyword planning",
+                  "Group 30-day search terms into core, category, pain-point and scenario layers; check each term’s ranking, AI mention and product card; lock the first batch",
+                  "Keyword list + baseline diagnosis",
+                  "2–3 days"
+                ],
+                [
+                  "③ Plan and sign-off",
+                  "Select the first batch by heat, competition and priority; decide ranking vs AI mention; produce the plan and quote",
+                  "Term list + plan + contract + sign-off",
+                  "5–7 days"
+                ],
+                [
+                  "④ Content and ranking",
+                  "Produce compliant notes naming brand, product and selling points, lift engagement, broaden the sample across accounts and scenarios, optimise against real questions",
+                  "Content pack + publishing log + action list",
+                  "3–5 days after kick-off"
+                ],
+                [
+                  "⑤ Monitoring dashboard",
+                  "Weekly check: position under target terms, whether AI mentions you, card performance; investigate any drop",
+                  "Weekly brief + dashboard",
+                  "Weekly"
+                ],
+                [
+                  "⑥ Review and iterate",
+                  "Monthly review of goals, keyword priority and next-phase direction; investigate anomalies quickly",
+                  "Monthly report + next-month actions",
+                  "Monthly"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "Your side is light: fill the form, confirm facts and messaging, and grant dashboard access or export data. Everything else sits with the delivery team."
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "Prepare",
+                  "title": "Request form · gap list · execution plan · contract · sign-off",
+                  "desc": "",
+                  "list": []
+                },
+                {
+                  "no": "Diagnose",
+                  "title": "Keyword list · baseline diagnosis · priority term list",
+                  "desc": "",
+                  "list": []
+                },
+                {
+                  "no": "Produce",
+                  "title": "Content pack · publishing log · action list",
+                  "desc": "",
+                  "list": []
+                },
+                {
+                  "no": "Monitor",
+                  "title": "Weekly brief · monthly review · action list",
+                  "desc": "",
+                  "list": []
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Three things to watch",
+              "desc": "(1) Pick the service items before filling the form: six for brands, three for categories; the more complete the generic fields, the sharper the diagnosis. (2) Product data must be complete: SKU in the product name, detail page link for ranking work, one brand per row. (3) The card precondition sits on your side: baseline sales and reviews, consistent brand definition across AI content and notes, and a term that actually has a card slot — without these, AI cannot surface a card."
             }
           ]
         }

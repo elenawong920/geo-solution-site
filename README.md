@@ -28,7 +28,7 @@
 | 教育培训行业方案 | `education.html` | 高校 / 留学语培 / K12 素质教育 / 职业考证（线下可见 + 线上承接） |
 | 本地生活行业方案 | `local.html` | 家政 / 洗衣 / 家电清洗维修 / 外卖（四维提问图谱 + 日级监测） |
 | 快消品行业方案 | `fmcg.html` | 母婴 / 节庆礼盒 / 常温乳品（把口语与体感翻译成可引用事实） |
-| 小红书点点 GEO 解决方案 | `xiaohongshu.html` | 平台专页：三大排名位、四大机会、三个优化模块（榜单 / AI 提及 / 商品卡） |
+| 红书点点 GEO 解决方案 | `xiaohongshu.html` | 平台专页：三大排名位、四大机会、三个优化模块（榜单 / AI 提及 / 商品卡） |
 | 金融保险行业方案 | `insurance.html` | 保险行业 GEO 通用方案 202608 + 消费金融适用方案与实证案例 |
 | 文化旅游行业方案 | `tourism.html` | 京东科技 GEO 对外介绍版【文旅】含案例 20261009 |
 | 工业品与 B2B 采购方案 | `industrial.html` | 京东科技 GEO 工业品行业方案 1028（京东工业） |
@@ -65,9 +65,9 @@
 `attr-yuanbao-card.jpg` + `attr-yuanbao-jd.jpg`（元宝商卡与其跳转的京购商详）、`attr-qwen-card.jpg` + `attr-taobao-order.jpg`（千问商卡与无标识的淘宝订单，作反例）。
 竖版手机图用新增的 `gallery` 布局 `layout: "phones"`（两列 440px 居中，640px 以下塌成单列）；订单两张已补齐等高再入库。
 
-**小红书点点页（2026-11-29）**：新建 `xiaohongshu.html`（第 16 页，第 2 个平台专页，另一个是 chatgpt-ads）。
+**红书点点页（2026-11-29）**：新建 `xiaohongshu.html`（第 16 页，第 2 个平台专页，另一个是 chatgpt-ads）。
 素材为 11 页图片型 PPT（无文字层，走 png 渲染 + 逐页读图）。结构：hero → 三大排名位 → 四个机会 → 三个优化模块 →
-提问场景写法 → 适合谁 + 边界说明。导航与页脚「通用方案」列已加「小红书点点」。
+提问场景写法 → 适合谁 + 边界说明。导航与页脚「通用方案」列已加「红书点点」。
 
 **页脚改版（2026-11-24）**：解决方案列从 13 项单列拆成「通用方案（4）+ 行业方案（9）」两列，页脚变 4 列；
 手机端改 2×2 网格、行业列通栏内两列。数据侧给 footer 列加了 `kind:'industry'` 标记，渲染器输出 `.footer__col--industry`。
@@ -122,7 +122,7 @@ geo-site/
 ├── education.html              教育培训行业方案页
 ├── local.html                  本地生活行业方案页
 ├── fmcg.html                   快消品行业方案页
-├── xiaohongshu.html            小红书点点 GEO 解决方案
+├── xiaohongshu.html            红书点点 GEO 解决方案
 ├── insurance.html              金融保险行业方案页（保险 + 消费金融）
 ├── tourism.html                文化旅游行业方案页
 ├── industrial.html             工业品与 B2B 采购方案页
