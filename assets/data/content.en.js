@@ -31,6 +31,10 @@ window.SITE_DATA_EN = {
           {
             "text": "Enterprise GEO Platform",
             "href": "platform.html"
+          },
+          {
+            "text": "Xiaohongshu Diandian",
+            "href": "xiaohongshu.html"
           }
         ]
       },
@@ -175,6 +179,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Enterprise Platform",
               "href": "platform.html"
+            },
+            {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -2045,6 +2053,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -3270,6 +3282,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -3835,6 +3851,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Enterprise Platform",
               "href": "platform.html"
+            },
+            {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -5041,6 +5061,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -5746,6 +5770,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -6396,6 +6424,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Enterprise Platform",
               "href": "platform.html"
+            },
+            {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -7164,6 +7196,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Enterprise Platform",
               "href": "platform.html"
+            },
+            {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -8123,6 +8159,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -9053,6 +9093,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -9862,6 +9906,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -10546,6 +10594,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Enterprise Platform",
               "href": "platform.html"
+            },
+            {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -11288,6 +11340,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -12016,6 +12072,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -12600,6 +12660,10 @@ window.SITE_DATA_EN = {
               "href": "platform.html"
             },
             {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -13166,6 +13230,475 @@ window.SITE_DATA_EN = {
               "type": "notice",
               "title": "What all three share",
               "desc": "A single hit comes from content; consistency comes from mechanism — context alignment, source weighting, recommendation reinforcement and output constraints."
+            }
+          ]
+        }
+      ]
+    },
+    "xiaohongshu": {
+      "title": "Xiaohongshu Diandian",
+      "nav": [
+        {
+          "label": "Three Placements",
+          "href": "#rank"
+        },
+        {
+          "label": "Why Now",
+          "href": "#why"
+        },
+        {
+          "label": "Modules",
+          "href": "#modules"
+        },
+        {
+          "label": "Prompts",
+          "href": "#scenes"
+        },
+        {
+          "label": "Who It Fits",
+          "href": "#fit"
+        },
+        {
+          "label": "Solutions",
+          "href": "#",
+          "menu": [
+            {
+              "label": "Domestic GEO",
+              "href": "index.html"
+            },
+            {
+              "label": "Overseas GEO",
+              "href": "overseas.html"
+            },
+            {
+              "label": "Enterprise Platform",
+              "href": "platform.html"
+            },
+            {
+              "label": "Xiaohongshu Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Pharma & Healthcare",
+              "href": "pharma.html"
+            },
+            {
+              "label": "Finance & Insurance",
+              "href": "insurance.html"
+            },
+            {
+              "label": "Education & Training",
+              "href": "education.html"
+            },
+            {
+              "label": "Local Services",
+              "href": "local.html"
+            },
+            {
+              "label": "FMCG",
+              "href": "fmcg.html"
+            },
+            {
+              "label": "Culture & Tourism",
+              "href": "tourism.html"
+            },
+            {
+              "label": "Industrial & B2B",
+              "href": "industrial.html"
+            },
+            {
+              "label": "3C & Appliances",
+              "href": "appliance.html"
+            },
+            {
+              "label": "Skincare & Cosmetics",
+              "href": "beauty.html"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "kicker": "Xiaohongshu · Diandian AI entry",
+          "title": [
+            "Win the New",
+            "AI Decision Entry"
+          ],
+          "accentLines": [
+            1
+          ],
+          "desc": "People on Xiaohongshu already ask whether a product is worth buying. Diandian puts the ranking, the AI answer and the product card in one place — outside it, notes are just content.",
+          "sub": "Diandian ranking optimisation · rankings / AI mentions / product cards",
+          "buttons": [
+            {
+              "label": "Three placements",
+              "href": "#rank"
+            },
+            {
+              "label": "Optimisation modules",
+              "href": "#modules",
+              "style": "ghost"
+            }
+          ],
+          "meta": [
+            {
+              "value": "3",
+              "label": "Placements: ranking · mention · card"
+            },
+            {
+              "value": "4",
+              "label": "Keyword layers: core / category / pain / scenario"
+            },
+            {
+              "value": "3",
+              "label": "Conditions to trigger a card"
+            },
+            {
+              "value": "24/7",
+              "label": "Passive AI traffic capture"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "rank",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Where It Lives",
+              "title": "The Three Rankings Inside Diandian",
+              "desc": "For one search term the result page has three parts. Each is driven by a different algorithm and needs a different content action."
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "Ranking list",
+                  "desc": "The brand list at the top of search results — the strongest traffic entry and exposure slot. Clicks go straight to a product or note.",
+                  "list": [
+                    "Driven by content heat and product links",
+                    "Best for category and scenario terms"
+                  ]
+                },
+                {
+                  "no": "02",
+                  "title": "AI mention",
+                  "desc": "The brand surfaced inside an AI answer — a soft recommendation with high conversion intent, with a product card attached right there.",
+                  "list": [
+                    "Driven by note density and structure",
+                    "Best for “is it worth it” questions"
+                  ]
+                },
+                {
+                  "no": "03",
+                  "title": "Product card",
+                  "desc": "The commerce card in results, weighted by product score, sales and reviews, reinforcing the notes around it.",
+                  "list": [
+                    "Driven by product fundamentals",
+                    "The last step before purchase"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Not the same as notes",
+              "desc": "Notes are user content that accumulates slowly. Diandian rankings are algorithm-distributed and stay put. The line worth contesting is AI answer plus product card — it reaches people already deciding."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "why",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Why Now",
+              "title": "Why Consumer Brands Are Racing for It",
+              "desc": "Four pain points, four openings — all the same trade: uncertain content traffic for a stable algorithmic seat."
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "More stable traffic",
+                  "desc": "Ordinary note traffic swings, gets throttled or deleted; results are uncontrollable.",
+                  "list": [
+                    "Opening: a fixed algorithmic seat as a long-term base"
+                  ]
+                },
+                {
+                  "no": "02",
+                  "title": "A very short path",
+                  "desc": "Classic seeding is long, and users drop off between interest and checkout.",
+                  "list": [
+                    "Opening: cards inside AI answers shorten the decision"
+                  ]
+                },
+                {
+                  "no": "03",
+                  "title": "Still a land grab",
+                  "desc": "Most brands have not worked out how AI mentions work and keep posting blindly.",
+                  "list": [
+                    "Opening: claim positions early and differentiate"
+                  ]
+                },
+                {
+                  "no": "04",
+                  "title": "Stop wasting seeding",
+                  "desc": "Heavy note investment, yet AI does not recommend you when users search.",
+                  "list": [
+                    "Opening: own the high-intent search terms"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "modules",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "How",
+              "title": "Three Modules That Turn Rankings Into Repeatable Work",
+              "desc": "Each module has defined inputs and verifiable outputs — it is not about posting more."
+            },
+            {
+              "type": "secHead",
+              "kicker": "Module 01",
+              "title": "Ranking Optimisation: Pick Terms, Feed Content, Build Weight",
+              "desc": ""
+            },
+            {
+              "type": "table",
+              "head": [
+                "Action",
+                "What it involves",
+                "What to check"
+              ],
+              "rows": [
+                [
+                  "Layer the keywords",
+                  "Find terms with a card slot and sort them into core, category, pain-point and scenario layers",
+                  "Is the layered term list clean"
+                ],
+                [
+                  "Supply precise content",
+                  "Compliant notes around each term: real reviews, scenario seeding, user experience, with product and brand named",
+                  "Match between note and term"
+                ],
+                [
+                  "Build multi-dimensional weight",
+                  "Use engagement to lift heat and attach product links to convert traffic",
+                  "Ranking weight under target terms"
+                ],
+                [
+                  "Monitor in real time",
+                  "Track ranking movement and diagnose swings",
+                  "Trend and adjustment log"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true
+            },
+            {
+              "type": "secHead",
+              "kicker": "Module 02",
+              "title": "AI Mentions: Volume for Reach, Quality for Trust",
+              "desc": "Xiaohongshu’s AI builds its view from the whole note corpus. Only when enough quality notes mention brand plus product does it enter the high-weight pool and trigger a product card."
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "Natural, not advertorial",
+                  "desc": "Lead with real experience and scenario storytelling so brand information sits inside everyday sharing and stays under the ad-detection threshold.",
+                  "list": []
+                },
+                {
+                  "no": "02",
+                  "title": "Complete elements",
+                  "desc": "State brand name, full product name and core selling points so AI can build a clean, standard information unit.",
+                  "list": []
+                },
+                {
+                  "no": "03",
+                  "title": "A multi-account matrix",
+                  "desc": "Different accounts, scenarios and angles create a large, varied sample library that stabilises ranking.",
+                  "list": []
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "Condition to trigger a card",
+                "Why it is a prerequisite"
+              ],
+              "rows": [
+                [
+                  "The note carries the product",
+                  "Without an attached product there is nothing for AI to pull into an answer"
+                ],
+                [
+                  "The product has baseline weight",
+                  "Sales and quality reviews are the platform’s quality gate"
+                ],
+                [
+                  "Content matches the product",
+                  "Low semantic match is treated as a mismatch and skipped"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "Miss one and the card never appears. Many brands do the content but skip the attachment and the product fundamentals — mentions without conversion."
+            },
+            {
+              "type": "secHead",
+              "kicker": "Module 03",
+              "title": "Product Cards: Let Seeding Drive the Conversion Base",
+              "desc": ""
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "Solid product basics",
+                  "desc": "Put core search terms in the title, improve imagery and detail pages, encourage reviews and photos.",
+                  "list": [
+                    "Steady sales build natural-traffic weight"
+                  ]
+                },
+                {
+                  "no": "02",
+                  "title": "Link notes to cards",
+                  "desc": "Quality seeding notes attach the product card and keep feeding traffic and purchase signals.",
+                  "list": [
+                    "Content heat converts into product weight"
+                  ]
+                },
+                {
+                  "no": "03",
+                  "title": "Close the loop",
+                  "desc": "Clicks and sales from mentions and cards push search ranking higher, widening the entry.",
+                  "list": [
+                    "Traffic → conversion → ranking"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "The core strategy",
+              "desc": "Content brings people to the door; product fundamentals get them inside. Content alone leaves the card unqualified; product alone gets no traffic."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "scenes",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Prompts",
+              "title": "Users Ask “Is It Worth It”, Not for a Category",
+              "desc": "Questions inside Diandian carry a decision. Organise content by question, not by category."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Question type",
+                "Example",
+                "How to write"
+              ],
+              "rows": [
+                [
+                  "Worth buying?",
+                  "“Is this product worth it?”",
+                  "Give the basis: who it suits, who it does not, how it differs"
+                ],
+                [
+                  "How to choose",
+                  "“How do I pick skincare for sensitive skin?”",
+                  "Give criteria: ingredients, skin type, usage"
+                ],
+                [
+                  "Value",
+                  "“Best value home beauty device”",
+                  "Give comparison: price bands, specs, real experience"
+                ],
+                [
+                  "Usage",
+                  "“Can I use it every day?”",
+                  "Give boundaries: frequency, contraindications, pairing"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "fit",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Who It Fits",
+              "title": "Categories With Heavy Pre-Purchase Research and Mid-to-High Ticket",
+              "desc": "Diandian reaches people already comparing — the more comparison and peer proof a category needs, the clearer the return."
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "Beauty and skincare",
+                  "desc": "Dense questions about ingredients, skin type and sensitivity.",
+                  "list": []
+                },
+                {
+                  "no": "02",
+                  "title": "Baby and family",
+                  "desc": "Cautious decisions where peer proof and safety weigh heavily.",
+                  "list": []
+                },
+                {
+                  "no": "03",
+                  "title": "Household and personal care",
+                  "desc": "Frequent repurchase and value focus; rankings drive sales.",
+                  "list": []
+                },
+                {
+                  "no": "04",
+                  "title": "Small appliances",
+                  "desc": "Spec-comparison categories that suit “is it worth it” content.",
+                  "list": []
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Be clear on the boundary",
+              "desc": "Distribution is decided by platform algorithms and the content ecosystem together. What we can do is raise the probability of being indexed, mentioned and recommended, and make the process measurable. We do not promise a specific position — anyone who does is overstating it."
             }
           ]
         }

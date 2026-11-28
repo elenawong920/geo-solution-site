@@ -31,6 +31,10 @@ window.SITE_DATA = {
           {
             "text": "企业级 GEO 中台解决方案",
             "href": "platform.html"
+          },
+          {
+            "text": "小红书点点优化",
+            "href": "xiaohongshu.html"
           }
         ]
       },
@@ -175,6 +179,10 @@ window.SITE_DATA = {
             {
               "label": "企业级中台",
               "href": "platform.html"
+            },
+            {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "医药健康",
@@ -2045,6 +2053,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -3270,6 +3282,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -3835,6 +3851,10 @@ window.SITE_DATA = {
             {
               "label": "企业级中台",
               "href": "platform.html"
+            },
+            {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "医药健康",
@@ -5041,6 +5061,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -5746,6 +5770,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -6396,6 +6424,10 @@ window.SITE_DATA = {
             {
               "label": "企业级中台",
               "href": "platform.html"
+            },
+            {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "医药健康",
@@ -7164,6 +7196,10 @@ window.SITE_DATA = {
             {
               "label": "企业级中台",
               "href": "platform.html"
+            },
+            {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "医药健康",
@@ -8123,6 +8159,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -9053,6 +9093,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -9862,6 +9906,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -10546,6 +10594,10 @@ window.SITE_DATA = {
             {
               "label": "企业级中台",
               "href": "platform.html"
+            },
+            {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
             },
             {
               "label": "医药健康",
@@ -11288,6 +11340,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -12016,6 +12072,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -12600,6 +12660,10 @@ window.SITE_DATA = {
               "href": "platform.html"
             },
             {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -13166,6 +13230,475 @@ window.SITE_DATA = {
               "type": "notice",
               "title": "三个案例的共同点",
               "desc": "单点露出靠内容，连续达标靠机制：场景语义校准 + 信源持续加权 + 推荐逻辑强化 + 输出约束，四层协同才把「一次达标」变成「长期稳定」。"
+            }
+          ]
+        }
+      ]
+    },
+    "xiaohongshu": {
+      "title": "小红书点点优化",
+      "nav": [
+        {
+          "label": "三大排名",
+          "href": "#rank"
+        },
+        {
+          "label": "为什么做",
+          "href": "#why"
+        },
+        {
+          "label": "优化模块",
+          "href": "#modules"
+        },
+        {
+          "label": "提问场景",
+          "href": "#scenes"
+        },
+        {
+          "label": "适合谁",
+          "href": "#fit"
+        },
+        {
+          "label": "解决方案",
+          "href": "#",
+          "menu": [
+            {
+              "label": "国内 GEO",
+              "href": "index.html"
+            },
+            {
+              "label": "海外 GEO",
+              "href": "overseas.html"
+            },
+            {
+              "label": "企业级中台",
+              "href": "platform.html"
+            },
+            {
+              "label": "小红书点点",
+              "href": "xiaohongshu.html"
+            },
+            {
+              "label": "医药健康",
+              "href": "pharma.html"
+            },
+            {
+              "label": "金融保险",
+              "href": "insurance.html"
+            },
+            {
+              "label": "教育培训",
+              "href": "education.html"
+            },
+            {
+              "label": "本地生活",
+              "href": "local.html"
+            },
+            {
+              "label": "快消品",
+              "href": "fmcg.html"
+            },
+            {
+              "label": "文化旅游",
+              "href": "tourism.html"
+            },
+            {
+              "label": "工业品与 B2B",
+              "href": "industrial.html"
+            },
+            {
+              "label": "3C 家电",
+              "href": "appliance.html"
+            },
+            {
+              "label": "护肤彩妆",
+              "href": "beauty.html"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "kicker": "小红书 · 点点 AI 决策入口",
+          "title": [
+            "抢占小红书",
+            "AI 决策新入口"
+          ],
+          "accentLines": [
+            1
+          ],
+          "desc": "小红书里已经有人在问「这个产品值得入手吗」。点点把榜单、AI 答案和商品卡放在同一个入口——不在里面，笔记做得再多，也只是内容。",
+          "sub": "小红书点点排名优化 · 榜单 / AI 提及 / 商品卡三条线",
+          "buttons": [
+            {
+              "label": "三大排名位",
+              "href": "#rank"
+            },
+            {
+              "label": "优化模块",
+              "href": "#modules",
+              "style": "ghost"
+            }
+          ],
+          "meta": [
+            {
+              "value": "3",
+              "label": "大排名位：榜单 · AI 提及 · 商品卡"
+            },
+            {
+              "value": "4",
+              "label": "维关键词：核心 / 品类 / 痛点 / 场景"
+            },
+            {
+              "value": "3",
+              "label": "个条件触发商品卡"
+            },
+            {
+              "value": "全天候",
+              "label": "AI 被动承接流量"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "rank",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "入口在哪",
+              "title": "什么是小红书点点的三大排名",
+              "desc": "同一个搜索词下，点点的结果由三块组成。它们各自吃不同的算法，也各自对应不同的内容动作。"
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "榜单排名",
+                  "desc": "搜索结果顶部的品牌榜单，是强流量入口与曝光核心位。用户点击可直接跳转商品或笔记。",
+                  "list": [
+                    "吃内容热度与商品挂载",
+                    "适合打品类词、场景词"
+                  ]
+                },
+                {
+                  "no": "02",
+                  "title": "AI 提及露出",
+                  "desc": "AI 问答中主动提及品牌，属于软性种草的高转化场景。回答里可直接弹出商品卡片，实现「问答即成交」。",
+                  "list": [
+                    "吃笔记密度与表达结构",
+                    "适合打「值不值得买」类问题"
+                  ]
+                },
+                {
+                  "no": "03",
+                  "title": "商品卡",
+                  "desc": "搜索结果里的电商卡片，侧重商品权重、成交与评价，与笔记种草互相赋能。",
+                  "list": [
+                    "吃商品基础分与真实评价",
+                    "是转化的最后一格"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "和笔记的差别",
+              "desc": "传统笔记是用户 UGC，靠互动慢慢积累；点点排名是平台 AI 算法分发的结果，位置稳定、可被反复触达。真正值得抢的是「AI 问答 + 商品卡」这条线——它接的是已经在做决策的人。"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "why",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "为什么值得做",
+              "title": "C 端品牌为什么开始抢点点",
+              "desc": "四个痛点，四个机会——本质上都是同一件事：把不确定的内容流量，换成确定的算法席位。"
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "流量更稳定",
+                  "desc": "普通笔记流量波动剧烈，易被限流或删稿，效果不可控。",
+                  "list": [
+                    "机会：算法固定席位，可作长效「根据地」"
+                  ]
+                },
+                {
+                  "no": "02",
+                  "title": "转化链路极短",
+                  "desc": "传统种草路径长，从被种草到下单流失率高。",
+                  "list": [
+                    "机会：AI 问答直接挂商品卡，缩短决策"
+                  ]
+                },
+                {
+                  "no": "03",
+                  "title": "竞争仍在红利期",
+                  "desc": "大量品牌还没摸清 AI 提及逻辑，仍在盲目铺笔记。",
+                  "list": [
+                    "机会：先建立占位，形成差异化优势"
+                  ]
+                },
+                {
+                  "no": "04",
+                  "title": "解决种草浪费",
+                  "desc": "笔记投入不少，但用户搜索时 AI 不推荐，钱等于白花。",
+                  "list": [
+                    "机会：锁定主动搜索的高意向词"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "modules",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "怎么落地",
+              "title": "三个模块，把排名做成可复用的动作",
+              "desc": "每个模块都有明确的输入与可验收的产出，不靠「多铺几篇」。"
+            },
+            {
+              "type": "secHead",
+              "kicker": "模块 01",
+              "title": "榜单优化：先筛词，再堆内容，再拉权重",
+              "desc": ""
+            },
+            {
+              "type": "table",
+              "head": [
+                "动作",
+                "具体做什么",
+                "验收看什么"
+              ],
+              "rows": [
+                [
+                  "关键词分层",
+                  "筛出有卡片榜展示席位的词，按核心词 / 品类词 / 痛点词 / 场景词四层归类",
+                  "分层词表与词量结构是否清晰"
+                ],
+                [
+                  "内容精准供给",
+                  "围绕目标词产出合规笔记：真实测评、场景化种草、用户体验，完整植入产品信息与品牌名",
+                  "笔记与词的匹配度、收录情况"
+                ],
+                [
+                  "多维权重赋能",
+                  "用互动（点赞/收藏/评论）激活热度，合理挂载商品链接把流量变成商业价值",
+                  "目标词下的榜单综合权重"
+                ],
+                [
+                  "实时排名监控",
+                  "定期追踪词根排名变动，分析波动原因并及时调整内容与运营",
+                  "排名趋势与调整记录"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true
+            },
+            {
+              "type": "secHead",
+              "kicker": "模块 02",
+              "title": "AI 提及露出：以量取胜，以质取信",
+              "desc": "小红书 AI 靠全网笔记建立认知。当足量优质笔记密集提及「品牌 + 产品」时，才会被纳入高权重推荐库；用户提问时，AI 主动关联并触发商品卡。"
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "自然植入，拒绝硬广",
+                  "desc": "以真实体验、场景化叙事为主，让品牌信息融进日常分享，降低 AI 对广告的识别阈值。",
+                  "list": []
+                },
+                {
+                  "no": "02",
+                  "title": "要素齐全，精准抓取",
+                  "desc": "笔记里完整呈现「品牌名 + 产品全称 + 核心卖点」，形成标准化信息单元，便于 AI 建立强关联。",
+                  "list": []
+                },
+                {
+                  "no": "03",
+                  "title": "多维矩阵，丰富样本",
+                  "desc": "多账号、多场景、多角度输出，构建海量多元的样本库，提升排名稳定性。",
+                  "list": []
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "触发商品卡的条件",
+                "为什么是前提"
+              ],
+              "rows": [
+                [
+                  "笔记挂载了对应商品",
+                  "没有挂载，AI 回答里就没有可抓取的卡片载体"
+                ],
+                [
+                  "商品具备基础权重",
+                  "销量数据与优质评价是平台筛选商品质量的门槛"
+                ],
+                [
+                  "内容与产品高度匹配",
+                  "语义匹配度不够，就会被判定为推荐偏差而跳过"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "三条缺一条，卡片就不会出现。很多品牌只做了内容，没做挂载与商品基础分，所以「有提及、没成交」。"
+            },
+            {
+              "type": "secHead",
+              "kicker": "模块 03",
+              "title": "商品卡排名：用种草引擎带动转化基石",
+              "desc": "以内容种草为流量引擎，以商品基础为转化基石，双向赋能才能形成正向循环。"
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "夯实商品基础",
+                  "desc": "标题埋核心搜索词，优化主图与详情页的视觉吸引力，引导晒单与评价，积累真实口碑。",
+                  "list": [
+                    "稳步提升基础销量，筑牢自然流量权重"
+                  ]
+                },
+                {
+                  "no": "02",
+                  "title": "种草笔记联动",
+                  "desc": "海量优质种草笔记挂载商品卡，为商品持续输送内容流量与成交信号。",
+                  "list": [
+                    "内容热度直接转化为商品权重"
+                  ]
+                },
+                {
+                  "no": "03",
+                  "title": "形成正向循环",
+                  "desc": "AI 提及与卡片带来的点击成交，反过来拉升搜索排名，进一步扩大流量入口。",
+                  "list": [
+                    "流量增长 → 成交转化 → 排名提升"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "核心策略",
+              "desc": "内容负责把人带到门口，商品基础负责让人愿意进门。只做前者，卡片没有承接力；只做后者，没有流量进来。"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "scenes",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "提问场景",
+              "title": "用户不是搜品类，而是在问「值不值得」",
+              "desc": "点点里的问句自带决策属性。内容要按问句来组织，而不是按品类来堆。"
+            },
+            {
+              "type": "table",
+              "head": [
+                "问句类型",
+                "示例",
+                "内容该怎么写"
+              ],
+              "rows": [
+                [
+                  "值不值得买",
+                  "「XX 产品值得入手吗？」",
+                  "给判断依据：适合谁、不适合谁、和同类差在哪"
+                ],
+                [
+                  "怎么选",
+                  "「敏感肌护肤怎么选？」",
+                  "给筛选标准：成分、肤质、使用场景"
+                ],
+                [
+                  "性价比",
+                  "「家用美容仪性价比推荐」",
+                  "给横向对比：价格带、参数、真实体验"
+                ],
+                [
+                  "使用问题",
+                  "「这个能天天用吗？」",
+                  "给边界条件：频率、禁忌、搭配"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "fit",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "适合谁",
+              "title": "决策前重度种草、客单中高的品类最合适",
+              "desc": "点点接的是「已经在比较」的人，所以越需要比较、越依赖口碑的品类，收益越明显。"
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "美妆护肤",
+                  "desc": "成分、肤质、敏感肌等问句密集，最适合做 AI 提及与卡片。",
+                  "list": []
+                },
+                {
+                  "no": "02",
+                  "title": "母婴亲子",
+                  "desc": "决策谨慎、口碑权重高，父母会反复比较安全性。",
+                  "list": []
+                },
+                {
+                  "no": "03",
+                  "title": "家清与个护",
+                  "desc": "高频复购、性价比导向，排行榜与卡片位直接影响成交。",
+                  "list": []
+                },
+                {
+                  "no": "04",
+                  "title": "3C 小家电",
+                  "desc": "参数对比型品类，适合用「值不值得」类内容承接。",
+                  "list": []
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "边界说清楚",
+              "desc": "点点的分发由平台算法与内容生态共同决定，我们能做的是提高被收录、被提及与被推荐的概率，并把过程做成可监测的数据；不承诺具体名次——任何承诺具体排名的说法都不成立。"
             }
           ]
         }
