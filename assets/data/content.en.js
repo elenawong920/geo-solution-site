@@ -6,7 +6,7 @@ window.SITE_DATA_EN = {
     "brand": "JD Technology",
     "title": "JD Technology GEO — Generative Engine Optimization",
     "version": "v1.0",
-    "updated": "2026-11-28",
+    "updated": "2026-11-30",
     "updatedLabel": "Updated"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "As of 2026-11-27 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
+                      "note": "As of 2026-11-29 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017 (DeepSeek)",
-                          "value": "83.1T",
-                          "note": "MoM +7.6%"
+                          "value": "100T",
+                          "note": "MoM +20.3%"
                         },
                         {
                           "label": "Hy4 flash (Tencent)",
-                          "value": "38.7T",
-                          "note": "MoM +8.7%"
+                          "value": "26.6T",
+                          "note": "MoM -31.3%"
                         },
                         {
                           "label": "DS V4.1 Flash (DeepSeek)",
-                          "value": "13.9T",
-                          "note": "MoM -2.1%"
+                          "value": "13.5T",
+                          "note": "MoM -2.9%"
                         },
                         {
                           "label": "GLM 5.3 Flash (Zhipu)",
-                          "value": "13.2T",
-                          "note": "MoM -2.2%"
+                          "value": "12T",
+                          "note": "MoM -9.1%"
                         },
                         {
                           "label": "GPT-6 Luna (OpenAI)",
-                          "value": "7.42T",
-                          "note": "MoM -0.7%"
+                          "value": "7.39T",
+                          "note": "MoM -0.4%"
                         },
                         {
                           "label": "Claude Opus 5.5 (Anthropic)",
-                          "value": "6.36T",
-                          "note": "MoM -1.2%"
-                        },
-                        {
-                          "label": "Kimi K3.1 Pro (Moonshot AI)",
-                          "value": "4.85T",
-                          "note": "MoM +3.9%"
+                          "value": "6.55T",
+                          "note": "MoM +3.0%"
                         },
                         {
                           "label": "MiniMax M3.1 Flash (MiniMax)",
-                          "value": "4.73T",
-                          "note": "MoM -0.6%"
+                          "value": "4.76T",
+                          "note": "MoM +0.6%"
                         },
                         {
-                          "label": "Nemotron 3 Ultra (NVIDIA)",
-                          "value": "4.27T",
-                          "note": "MoM -0.2%"
+                          "label": "Kimi K3.1 Pro (Moonshot AI)",
+                          "value": "4.71T",
+                          "note": "MoM -2.9%"
                         },
                         {
                           "label": "GLM 5.3 (Zhipu)",
-                          "value": "4.16T",
-                          "note": "MoM +2.2%"
+                          "value": "4.37T",
+                          "note": "MoM +5.0%"
+                        },
+                        {
+                          "label": "Nemotron 3 Ultra (NVIDIA)",
+                          "value": "4.33T",
+                          "note": "MoM +1.4%"
                         }
                       ]
                     }
