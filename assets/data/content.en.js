@@ -6,7 +6,7 @@ window.SITE_DATA_EN = {
     "brand": "JD Technology",
     "title": "JD Technology GEO — Generative Engine Optimization",
     "version": "v1.0",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "updatedLabel": "Updated"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "As of 2026-11-30 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
+                      "note": "As of 2026-12-01 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017 (DeepSeek)",
-                          "value": "107T",
-                          "note": "MoM +7.0%"
+                          "value": "111T",
+                          "note": "MoM +3.7%"
                         },
                         {
                           "label": "Hy4 flash (Tencent)",
-                          "value": "24.5T",
-                          "note": "MoM -7.9%"
+                          "value": "20.7T",
+                          "note": "MoM -15.5%"
                         },
                         {
                           "label": "DS V4.1 Flash (DeepSeek)",
-                          "value": "13.3T",
-                          "note": "MoM -1.5%"
-                        },
-                        {
-                          "label": "GLM 5.3 Flash (Zhipu)",
-                          "value": "11.6T",
-                          "note": "MoM -3.3%"
-                        },
-                        {
-                          "label": "GPT-6 Luna (OpenAI)",
-                          "value": "7.25T",
-                          "note": "MoM -1.9%"
-                        },
-                        {
-                          "label": "Claude Opus 5.5 (Anthropic)",
-                          "value": "6.75T",
-                          "note": "MoM +3.1%"
-                        },
-                        {
-                          "label": "MiniMax M3.1 Flash (MiniMax)",
-                          "value": "4.79T",
-                          "note": "MoM +0.6%"
-                        },
-                        {
-                          "label": "Kimi K3.1 Pro (Moonshot AI)",
-                          "value": "4.67T",
+                          "value": "13.2T",
                           "note": "MoM -0.8%"
                         },
                         {
+                          "label": "GLM 5.3 Flash (Zhipu)",
+                          "value": "11.1T",
+                          "note": "MoM -4.3%"
+                        },
+                        {
+                          "label": "GPT-6 Luna (OpenAI)",
+                          "value": "7.19T",
+                          "note": "MoM -0.8%"
+                        },
+                        {
+                          "label": "Claude Opus 5.5 (Anthropic)",
+                          "value": "7.1T",
+                          "note": "MoM +5.2%"
+                        },
+                        {
+                          "label": "MiniMax M3.1 Flash (MiniMax)",
+                          "value": "4.95T",
+                          "note": "MoM +3.3%"
+                        },
+                        {
                           "label": "GLM 5.3 (Zhipu)",
-                          "value": "4.45T",
-                          "note": "MoM +1.8%"
+                          "value": "4.48T",
+                          "note": "MoM +0.7%"
+                        },
+                        {
+                          "label": "Kimi K3.1 Pro (Moonshot AI)",
+                          "value": "4.37T",
+                          "note": "MoM -6.4%"
                         },
                         {
                           "label": "Nemotron 3 Ultra (NVIDIA)",
-                          "value": "4.42T",
-                          "note": "MoM +2.1%"
+                          "value": "4.33T",
+                          "note": "MoM -2.0%"
                         }
                       ]
                     }

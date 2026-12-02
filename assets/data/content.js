@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "brand": "京东科技",
     "title": "京东科技 GEO 生成式引擎优化",
     "version": "v1.0",
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "updatedLabel": "更新于"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "截至 2026-11-30 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
+                      "note": "截至 2026-12-01 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017（DeepSeek）",
-                          "value": "107T",
-                          "note": "环比 +7.0%"
+                          "value": "111T",
+                          "note": "环比 +3.7%"
                         },
                         {
                           "label": "Hy4 flash（腾讯）",
-                          "value": "24.5T",
-                          "note": "环比 -7.9%"
+                          "value": "20.7T",
+                          "note": "环比 -15.5%"
                         },
                         {
                           "label": "DS V4.1 Flash（DeepSeek）",
-                          "value": "13.3T",
-                          "note": "环比 -1.5%"
-                        },
-                        {
-                          "label": "GLM 5.3 Flash（智谱）",
-                          "value": "11.6T",
-                          "note": "环比 -3.3%"
-                        },
-                        {
-                          "label": "GPT-6 Luna（OpenAI）",
-                          "value": "7.25T",
-                          "note": "环比 -1.9%"
-                        },
-                        {
-                          "label": "Claude Opus 5.5（Anthropic）",
-                          "value": "6.75T",
-                          "note": "环比 +3.1%"
-                        },
-                        {
-                          "label": "MiniMax M3.1 Flash（MiniMax）",
-                          "value": "4.79T",
-                          "note": "环比 +0.6%"
-                        },
-                        {
-                          "label": "Kimi K3.1 Pro（月之暗面）",
-                          "value": "4.67T",
+                          "value": "13.2T",
                           "note": "环比 -0.8%"
                         },
                         {
+                          "label": "GLM 5.3 Flash（智谱）",
+                          "value": "11.1T",
+                          "note": "环比 -4.3%"
+                        },
+                        {
+                          "label": "GPT-6 Luna（OpenAI）",
+                          "value": "7.19T",
+                          "note": "环比 -0.8%"
+                        },
+                        {
+                          "label": "Claude Opus 5.5（Anthropic）",
+                          "value": "7.1T",
+                          "note": "环比 +5.2%"
+                        },
+                        {
+                          "label": "MiniMax M3.1 Flash（MiniMax）",
+                          "value": "4.95T",
+                          "note": "环比 +3.3%"
+                        },
+                        {
                           "label": "GLM 5.3（智谱）",
-                          "value": "4.45T",
-                          "note": "环比 +1.8%"
+                          "value": "4.48T",
+                          "note": "环比 +0.7%"
+                        },
+                        {
+                          "label": "Kimi K3.1 Pro（月之暗面）",
+                          "value": "4.37T",
+                          "note": "环比 -6.4%"
                         },
                         {
                           "label": "Nemotron 3 Ultra（NVIDIA）",
-                          "value": "4.42T",
-                          "note": "环比 +2.1%"
+                          "value": "4.33T",
+                          "note": "环比 -2.0%"
                         }
                       ]
                     }
