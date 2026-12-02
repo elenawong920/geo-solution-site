@@ -13408,6 +13408,27 @@ window.SITE_DATA = {
               ]
             },
             {
+              "type": "gallery",
+              "layout": "trio",
+              "items": [
+                {
+                  "src": "assets/img/rednote-rank.jpg",
+                  "alt": "点点搜索结果顶部的品牌榜单：小型冰箱推荐，海尔 118L 58% 人推荐、TCL 112L 21% 人推荐",
+                  "cap": "<b>①</b>　搜「小型冰箱推荐」，榜单直接给品牌与型号，后面还带「58% 人推荐 / 21% 人推荐」——最靠前的曝光位。"
+                },
+                {
+                  "src": "assets/img/rednote-mention.jpg",
+                  "alt": "AI 回答正文中主动提及品牌与系列",
+                  "cap": "<b>②</b>　AI 在回答里写到具体系列与卖点（「香奈儿 巴黎系列：木质玫瑰香」），品牌是在解释里被提到的。"
+                },
+                {
+                  "src": "assets/img/rednote-card.jpg",
+                  "alt": "AI 回答下方带出的商品卡列表：Aesop、Byredo、Jo Malone",
+                  "cap": "<b>③</b>　同一条回答下面跟商品卡，带价格与「N 个商家在售」，点进去就是商详。"
+                }
+              ]
+            },
+            {
               "type": "notice",
               "title": "和笔记的差别",
               "desc": "传统笔记是用户 UGC，靠互动慢慢积累；点点排名是平台 AI 算法分发的结果，位置稳定、可被反复触达。真正值得抢的是「AI 问答 + 商品卡」这条线——它接的是已经在做决策的人。"

@@ -13408,6 +13408,27 @@ window.SITE_DATA_EN = {
               ]
             },
             {
+              "type": "gallery",
+              "layout": "trio",
+              "items": [
+                {
+                  "src": "assets/img/rednote-rank.jpg",
+                  "alt": "Brand ranking at the top of Diandian search results",
+                  "cap": "<b>①</b>　Search “small fridge recommendation” and the list gives brands, models and a “58% recommend” share — the earliest exposure slot."
+                },
+                {
+                  "src": "assets/img/rednote-mention.jpg",
+                  "alt": "The AI answer naming a brand and product line",
+                  "cap": "<b>②</b>　The answer names a specific line and its selling points; the brand is mentioned inside an explanation."
+                },
+                {
+                  "src": "assets/img/rednote-card.jpg",
+                  "alt": "Product cards under an AI answer: Aesop, Byredo, Jo Malone",
+                  "cap": "<b>③</b>　Cards follow the same answer with price and seller count — one tap to the product page."
+                }
+              ]
+            },
+            {
               "type": "notice",
               "title": "Not the same as notes",
               "desc": "Notes are user content that accumulates slowly. Diandian rankings are algorithm-distributed and stay put. The line worth contesting is AI answer plus product card — it reaches people already deciding."
