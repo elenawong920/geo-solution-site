@@ -6,7 +6,7 @@ window.SITE_DATA_EN = {
     "brand": "JD Technology",
     "title": "JD Technology GEO — Generative Engine Optimization",
     "version": "v1.0",
-    "updated": "2026-12-03",
+    "updated": "2026-12-05",
     "updatedLabel": "Updated"
   },
   "footer": {
@@ -670,52 +670,52 @@ window.SITE_DATA_EN = {
                     {
                       "type": "bars",
                       "max": 100,
-                      "note": "Data month: 2026-10 · Source: AI Product Rankings · Unit: monthly active users (MAU). Scope: China foundation-model apps GEO clients focus on, sorted by MAU.",
+                      "note": "Data month: 2026-11 · Source: AI Product Rankings · Unit: monthly active users (MAU). Scope: China foundation-model apps GEO clients focus on, sorted by MAU.",
                       "items": [
                         {
                           "label": "Doubao (ByteDance)",
-                          "value": "312M",
-                          "note": "MoM -0.20%"
+                          "value": "351M",
+                          "note": "MoM +12.56%"
                         },
                         {
                           "label": "Qwen (Alibaba)",
-                          "value": "279M",
-                          "note": "MoM +0.89%"
+                          "value": "300M",
+                          "note": "MoM +7.49%"
                         },
                         {
                           "label": "DeepSeek",
-                          "value": "141M",
-                          "note": "MoM +1.28%"
+                          "value": "138M",
+                          "note": "MoM -2.12%"
                         },
                         {
                           "label": "Tencent Yuanbao (Tencent)",
-                          "value": "89.71M",
-                          "note": "MoM -2.78%"
+                          "value": "87.34M",
+                          "note": "MoM -2.64%"
                         },
                         {
                           "label": "Kimi (Moonshot AI)",
-                          "value": "24.35M",
-                          "note": "MoM +5.19%"
+                          "value": "22.91M",
+                          "note": "MoM -5.91%"
                         },
                         {
                           "label": "Nano AI Search (360)",
-                          "value": "6.18M",
-                          "note": "MoM -6.60%"
+                          "value": "5.73M",
+                          "note": "MoM -7.41%"
                         },
                         {
                           "label": "ERNIE Bot (Baidu)",
-                          "value": "5.26M",
-                          "note": "MoM -3.67%"
+                          "value": "5.08M",
+                          "note": "MoM -3.46%"
                         },
                         {
                           "label": "ChatGLM (Zhipu)",
-                          "value": "3.92M",
-                          "note": "MoM -4.82%"
+                          "value": "3.63M",
+                          "note": "MoM -7.26%"
                         },
                         {
                           "label": "MiniMax",
-                          "value": "3.5M",
-                          "note": "MoM -3.26%"
+                          "value": "3.38M",
+                          "note": "MoM -3.56%"
                         }
                       ]
                     }
@@ -727,47 +727,47 @@ window.SITE_DATA_EN = {
                     {
                       "type": "bars",
                       "max": 100,
-                      "note": "Data month: 2026-10 · Source: AI Product Rankings (global list) · Unit: monthly active users (MAU), sorted by MAU.",
+                      "note": "Data month: 2026-11 · Source: AI Product Rankings (global list) · Unit: monthly active users (MAU), sorted by MAU.",
                       "items": [
                         {
                           "label": "ChatGPT (OpenAI)",
-                          "value": "1.16B",
-                          "note": "MoM +6.01%"
+                          "value": "1.23B",
+                          "note": "MoM +6.19%"
                         },
                         {
                           "label": "Gemini (Google)",
-                          "value": "270M",
-                          "note": "MoM +12.55%"
+                          "value": "382M",
+                          "note": "MoM +41.47%"
                         },
                         {
                           "label": "Copilot (Microsoft)",
-                          "value": "152M",
-                          "note": "MoM +3.08%"
+                          "value": "136M",
+                          "note": "MoM -10.53%"
                         },
                         {
                           "label": "Claude (Anthropic)",
-                          "value": "75.52M",
-                          "note": "MoM +28.10%"
+                          "value": "113M",
+                          "note": "MoM +50.14%"
                         },
                         {
                           "label": "Grok (xAI)",
-                          "value": "70.28M",
-                          "note": "MoM +4.94%"
-                        },
-                        {
-                          "label": "Perplexity",
-                          "value": "20.98M",
-                          "note": "MoM -7.40%"
+                          "value": "65.9M",
+                          "note": "MoM -6.24%"
                         },
                         {
                           "label": "Character.AI",
-                          "value": "18.37M",
-                          "note": "MoM +0.68%"
+                          "value": "18.86M",
+                          "note": "MoM +2.67%"
+                        },
+                        {
+                          "label": "Perplexity",
+                          "value": "18.85M",
+                          "note": "MoM -10.15%"
                         },
                         {
                           "label": "Nova (Amazon)",
-                          "value": "17.77M",
-                          "note": "MoM +1.67%"
+                          "value": "16.88M",
+                          "note": "MoM -5.00%"
                         }
                       ]
                     }
@@ -839,57 +839,57 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "As of 2026-12-02 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
+                      "note": "As of 2026-12-04 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017 (DeepSeek)",
-                          "value": "110T",
-                          "note": "MoM -0.9%"
+                          "value": "107T",
+                          "note": "MoM -3.6%"
                         },
                         {
                           "label": "Hy4 flash (Tencent)",
-                          "value": "18.7T",
-                          "note": "MoM -9.7%"
+                          "value": "13.7T",
+                          "note": "MoM -14.9%"
                         },
                         {
                           "label": "DS V4.1 Flash (DeepSeek)",
-                          "value": "13.2T",
-                          "note": "MoM 0.0%"
+                          "value": "13.4T",
+                          "note": "MoM +0.8%"
                         },
                         {
                           "label": "GLM 5.3 Flash (Zhipu)",
-                          "value": "11.1T",
-                          "note": "MoM 0.0%"
+                          "value": "12.2T",
+                          "note": "MoM +4.3%"
                         },
                         {
                           "label": "Claude Opus 5.5 (Anthropic)",
-                          "value": "7.31T",
-                          "note": "MoM +3.0%"
+                          "value": "8.18T",
+                          "note": "MoM +4.5%"
                         },
                         {
                           "label": "GPT-6 Luna (OpenAI)",
-                          "value": "7.19T",
-                          "note": "MoM 0.0%"
+                          "value": "7.29T",
+                          "note": "MoM +1.8%"
                         },
                         {
                           "label": "MiniMax M3.1 Flash (MiniMax)",
-                          "value": "4.9T",
-                          "note": "MoM -1.0%"
+                          "value": "4.8T",
+                          "note": "MoM -1.2%"
                         },
                         {
                           "label": "Kimi K3.1 Pro (Moonshot AI)",
-                          "value": "4.49T",
-                          "note": "MoM +2.7%"
-                        },
-                        {
-                          "label": "GLM 5.3 (Zhipu)",
-                          "value": "4.49T",
-                          "note": "MoM +0.2%"
+                          "value": "4.76T",
+                          "note": "MoM +6.0%"
                         },
                         {
                           "label": "Gemini 4 Neon (Google)",
-                          "value": "4.4T",
-                          "note": "MoM New entry"
+                          "value": "4.61T",
+                          "note": "MoM +1.5%"
+                        },
+                        {
+                          "label": "Nemotron 3 Ultra (NVIDIA)",
+                          "value": "4.56T",
+                          "note": "MoM +2.9%"
                         }
                       ]
                     }

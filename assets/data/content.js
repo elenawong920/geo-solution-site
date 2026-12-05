@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "brand": "京东科技",
     "title": "京东科技 GEO 生成式引擎优化",
     "version": "v1.0",
-    "updated": "2026-12-03",
+    "updated": "2026-12-05",
     "updatedLabel": "更新于"
   },
   "footer": {
@@ -670,52 +670,52 @@ window.SITE_DATA = {
                     {
                       "type": "bars",
                       "max": 100,
-                      "note": "数据月份：2026 年 10 月 · 来源：AI 产品榜 · 单位：月活跃用户（MAU）。口径：GEO 客户重点关注的国内基础模型 App 名单，按 MAU 降序。",
+                      "note": "数据月份：2026 年 11 月 · 来源：AI 产品榜 · 单位：月活跃用户（MAU）。口径：GEO 客户重点关注的国内基础模型 App 名单，按 MAU 降序。",
                       "items": [
                         {
                           "label": "豆包（字节）",
-                          "value": "3.12 亿",
-                          "note": "环比 -0.20%"
+                          "value": "3.51 亿",
+                          "note": "环比 +12.56%"
                         },
                         {
                           "label": "千问（阿里）",
-                          "value": "2.79 亿",
-                          "note": "环比 +0.89%"
+                          "value": "3.00 亿",
+                          "note": "环比 +7.49%"
                         },
                         {
                           "label": "DeepSeek（深度求索）",
-                          "value": "1.41 亿",
-                          "note": "环比 +1.28%"
+                          "value": "1.38 亿",
+                          "note": "环比 -2.12%"
                         },
                         {
                           "label": "腾讯元宝（腾讯）",
-                          "value": "8971 万",
-                          "note": "环比 -2.78%"
+                          "value": "8734 万",
+                          "note": "环比 -2.64%"
                         },
                         {
                           "label": "Kimi（月之暗面）",
-                          "value": "2435 万",
-                          "note": "环比 +5.19%"
+                          "value": "2291 万",
+                          "note": "环比 -5.91%"
                         },
                         {
                           "label": "纳米AI搜索（360）",
-                          "value": "618 万",
-                          "note": "环比 -6.60%"
+                          "value": "573 万",
+                          "note": "环比 -7.41%"
                         },
                         {
                           "label": "文心（百度）",
-                          "value": "526 万",
-                          "note": "环比 -3.67%"
+                          "value": "508 万",
+                          "note": "环比 -3.46%"
                         },
                         {
                           "label": "智谱清言（智谱）",
-                          "value": "392 万",
-                          "note": "环比 -4.82%"
+                          "value": "363 万",
+                          "note": "环比 -7.26%"
                         },
                         {
                           "label": "MiniMax（稀宇科技）",
-                          "value": "350 万",
-                          "note": "环比 -3.26%"
+                          "value": "338 万",
+                          "note": "环比 -3.56%"
                         }
                       ]
                     }
@@ -727,47 +727,47 @@ window.SITE_DATA = {
                     {
                       "type": "bars",
                       "max": 100,
-                      "note": "数据月份：2026 年 10 月 · 来源：AI 产品榜（全球榜）· 单位：月活跃用户（MAU），按 MAU 降序。",
+                      "note": "数据月份：2026 年 11 月 · 来源：AI 产品榜（全球榜）· 单位：月活跃用户（MAU），按 MAU 降序。",
                       "items": [
                         {
                           "label": "ChatGPT（OpenAI）",
-                          "value": "11.6 亿",
-                          "note": "环比 +6.01%"
+                          "value": "12.3 亿",
+                          "note": "环比 +6.19%"
                         },
                         {
                           "label": "Gemini（Google）",
-                          "value": "2.70 亿",
-                          "note": "环比 +12.55%"
+                          "value": "3.82 亿",
+                          "note": "环比 +41.47%"
                         },
                         {
                           "label": "Copilot（Microsoft）",
-                          "value": "1.52 亿",
-                          "note": "环比 +3.08%"
+                          "value": "1.36 亿",
+                          "note": "环比 -10.53%"
                         },
                         {
                           "label": "Claude（Anthropic）",
-                          "value": "7552 万",
-                          "note": "环比 +28.10%"
+                          "value": "1.13 亿",
+                          "note": "环比 +50.14%"
                         },
                         {
                           "label": "Grok（xAI）",
-                          "value": "7028 万",
-                          "note": "环比 +4.94%"
-                        },
-                        {
-                          "label": "Perplexity",
-                          "value": "2098 万",
-                          "note": "环比 -7.40%"
+                          "value": "6590 万",
+                          "note": "环比 -6.24%"
                         },
                         {
                           "label": "Character.AI",
-                          "value": "1837 万",
-                          "note": "环比 +0.68%"
+                          "value": "1886 万",
+                          "note": "环比 +2.67%"
+                        },
+                        {
+                          "label": "Perplexity",
+                          "value": "1885 万",
+                          "note": "环比 -10.15%"
                         },
                         {
                           "label": "Nova（亚马逊）",
-                          "value": "1777 万",
-                          "note": "环比 +1.67%"
+                          "value": "1688 万",
+                          "note": "环比 -5.00%"
                         }
                       ]
                     }
@@ -839,57 +839,57 @@ window.SITE_DATA = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "截至 2026-12-02 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
+                      "note": "截至 2026-12-04 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017（DeepSeek）",
-                          "value": "110T",
-                          "note": "环比 -0.9%"
+                          "value": "107T",
+                          "note": "环比 -3.6%"
                         },
                         {
                           "label": "Hy4 flash（腾讯）",
-                          "value": "18.7T",
-                          "note": "环比 -9.7%"
+                          "value": "13.7T",
+                          "note": "环比 -14.9%"
                         },
                         {
                           "label": "DS V4.1 Flash（DeepSeek）",
-                          "value": "13.2T",
-                          "note": "环比 0.0%"
+                          "value": "13.4T",
+                          "note": "环比 +0.8%"
                         },
                         {
                           "label": "GLM 5.3 Flash（智谱）",
-                          "value": "11.1T",
-                          "note": "环比 0.0%"
+                          "value": "12.2T",
+                          "note": "环比 +4.3%"
                         },
                         {
                           "label": "Claude Opus 5.5（Anthropic）",
-                          "value": "7.31T",
-                          "note": "环比 +3.0%"
+                          "value": "8.18T",
+                          "note": "环比 +4.5%"
                         },
                         {
                           "label": "GPT-6 Luna（OpenAI）",
-                          "value": "7.19T",
-                          "note": "环比 0.0%"
+                          "value": "7.29T",
+                          "note": "环比 +1.8%"
                         },
                         {
                           "label": "MiniMax M3.1 Flash（MiniMax）",
-                          "value": "4.9T",
-                          "note": "环比 -1.0%"
+                          "value": "4.8T",
+                          "note": "环比 -1.2%"
                         },
                         {
                           "label": "Kimi K3.1 Pro（月之暗面）",
-                          "value": "4.49T",
-                          "note": "环比 +2.7%"
-                        },
-                        {
-                          "label": "GLM 5.3（智谱）",
-                          "value": "4.49T",
-                          "note": "环比 +0.2%"
+                          "value": "4.76T",
+                          "note": "环比 +6.0%"
                         },
                         {
                           "label": "Gemini 4 Neon（Google）",
-                          "value": "4.4T",
-                          "note": "环比 新入榜"
+                          "value": "4.61T",
+                          "note": "环比 +1.5%"
+                        },
+                        {
+                          "label": "Nemotron 3 Ultra（NVIDIA）",
+                          "value": "4.56T",
+                          "note": "环比 +2.9%"
                         }
                       ]
                     }
