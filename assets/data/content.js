@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "brand": "京东科技",
     "title": "京东科技 GEO 生成式引擎优化",
     "version": "v1.0",
-    "updated": "2026-12-07",
+    "updated": "2026-12-08",
     "updatedLabel": "更新于"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "截至 2026-12-06 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
+                      "note": "截至 2026-12-07 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017（DeepSeek）",
-                          "value": "85.9T",
-                          "note": "环比 -11.8%"
+                          "value": "77.8T",
+                          "note": "环比 -9.4%"
                         },
                         {
                           "label": "DS V4.1 Flash（DeepSeek）",
-                          "value": "13.3T",
-                          "note": "环比 -0.7%"
+                          "value": "13T",
+                          "note": "环比 -2.3%"
                         },
                         {
                           "label": "GLM 5.3 Flash（智谱）",
-                          "value": "12T",
-                          "note": "环比 -2.4%"
-                        },
-                        {
-                          "label": "Hy4 flash *（腾讯）",
-                          "value": "10.7T",
-                          "note": "环比 -12.3%"
+                          "value": "12.6T",
+                          "note": "环比 +5.0%"
                         },
                         {
                           "label": "Claude Opus 5.5（Anthropic）",
-                          "value": "9.21T",
-                          "note": "环比 +6.4%"
+                          "value": "9.82T",
+                          "note": "环比 +6.6%"
+                        },
+                        {
+                          "label": "Hy4 flash *（腾讯）",
+                          "value": "8.55T",
+                          "note": "环比 -20.1%"
                         },
                         {
                           "label": "GPT-6 Luna（OpenAI）",
-                          "value": "7.42T",
-                          "note": "环比 +0.5%"
+                          "value": "7.44T",
+                          "note": "环比 +0.3%"
                         },
                         {
                           "label": "Kimi K3.1 Pro（月之暗面）",
-                          "value": "4.78T",
-                          "note": "环比 -1.4%"
+                          "value": "4.98T",
+                          "note": "环比 +4.2%"
                         },
                         {
                           "label": "MiniMax M3.1 Flash（MiniMax）",
-                          "value": "4.76T",
-                          "note": "环比 +1.1%"
+                          "value": "4.64T",
+                          "note": "环比 -2.5%"
                         },
                         {
                           "label": "Nemotron 3 Ultra（NVIDIA）",
-                          "value": "4.63T",
-                          "note": "环比 +0.2%"
+                          "value": "4.56T",
+                          "note": "环比 -1.5%"
                         },
                         {
                           "label": "GLM 5.3（智谱）",
-                          "value": "3.99T",
-                          "note": "环比 -0.7%"
+                          "value": "3.72T",
+                          "note": "环比 -6.8%"
                         }
                       ]
                     }
