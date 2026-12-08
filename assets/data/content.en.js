@@ -670,7 +670,7 @@ window.SITE_DATA_EN = {
                     {
                       "type": "bars",
                       "max": 100,
-                      "note": "Data month: 2026-11 · Source: AI Product Rankings · Unit: monthly active users (MAU). Scope: China foundation-model apps GEO clients focus on, sorted by MAU.",
+                      "note": "Data month: 2026-11 · Source: AI Product Rankings · Unit: monthly active users (MAU). Scope: China foundation-model apps GEO clients focus on, sorted by MAU. Out-of-scope note: Tencent's Q3 earnings call (Nov 18) confirmed Yuanbao missed expectations, with spending sharply cut and focus shifted back to model capability. WeChat-native assistant Xiaowei has 30M DAU by interactions, 30+ entry points and Mini Program / WeChat Store integration for transactions; with no standalone app, it is not counted in any of the three rankings.",
                       "items": [
                         {
                           "label": "Doubao (ByteDance)",

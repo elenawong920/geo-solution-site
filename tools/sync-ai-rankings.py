@@ -303,6 +303,18 @@ def period_info(raw: str) -> dict:
     }
 
 
+def outside_notes(source: str) -> tuple[str, str]:
+    """读取图表页脚的「框架外注记」，供官网 A 栏 Tab 的 note 追加。
+    这两个 span 由图表 HTML 提供，数值/文字均来自同一份图表，不另抄一套。
+    """
+    def grab(span_id: str) -> str:
+        m = re.search(
+            r'<div id="%s"[^>]*>([\s\S]*?)</div>' % span_id, source
+        )
+        return clean(m.group(1)) if m else ""
+    return grab("outside-note-zh"), grab("outside-note-en")
+
+
 def sync_language(data: dict, parsed: dict, lang: str, chart_date: str) -> None:
     engine = next(s for s in data["pages"]["home"]["sections"] if s.get("id") == "engine")
     tabs_block = next(b for b in engine["blocks"] if b.get("type") == "tabs")
@@ -358,6 +370,10 @@ def sync_language(data: dict, parsed: dict, lang: str, chart_date: str) -> None:
         tabs[3]["panels"][0]["note"] = (
             f"{c_en}Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week."
         )
+    outside = parsed.get("outside", ("", ""))
+    extra = outside[0] if lang == "zh" else outside[1]
+    if extra:
+        tabs[0]["panels"][0]["note"] = tabs[0]["panels"][0]["note"] + " " + extra
     data["meta"]["updated"] = chart_date
 
 
@@ -372,6 +388,7 @@ def main() -> None:
         "b": next(iter(parse_rows(columns[1]).values()), []),
         "c": next(iter(parse_rows(columns[2]).values()), []),
         "dates": {},
+        "outside": outside_notes(source),
     }
     if not parsed["b"] or not parsed["c"]:
         raise SystemExit("B/C 栏数据解析为空，已中止，不写入站点")
