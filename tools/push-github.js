@@ -141,7 +141,10 @@ const STALE = [
   'assets/img/platform-report.jpg',     /* 已被 platform-report-desens.jpg 取代 */
   'assets/img/ind-answer-before.jpg',   /* 已合并成 ind-answer-ba.jpg */
   'assets/img/ind-answer-after.jpg',
-  'assets/img/ap-answer-laundry.jpg'    /* 未采用 */
+  'assets/img/ap-answer-laundry.jpg',   /* 未采用 */
+  'assets/img/aidoctor-entry.jpg',      /* 大为医生区块未过市场，2026-12-09 撤下（本地归档 tools/archive/img/） */
+  'assets/img/aidoctor-chat.jpg',
+  'assets/img/aidoctor-buy.jpg'
 ];
 let staleRemoved = 0;
 for (const rel of STALE) {
