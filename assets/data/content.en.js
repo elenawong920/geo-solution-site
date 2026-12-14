@@ -6,7 +6,7 @@ window.SITE_DATA_EN = {
     "brand": "JD Technology",
     "title": "JD Technology GEO — Generative Engine Optimization",
     "version": "v1.0",
-    "updated": "2026-12-11",
+    "updated": "2026-12-14",
     "updatedLabel": "Updated"
   },
   "footer": {
@@ -778,57 +778,57 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "Data month: 2026-10 · Source: AI Product Rankings (website list) · China TOP 10 · Unit: monthly visits (includes repeat visits).",
+                      "note": "Data month: 2026-11 · Source: AI Product Rankings (website list) · China TOP 10 · Unit: monthly visits (includes repeat visits).",
                       "items": [
                         {
                           "label": "DeepSeek",
-                          "value": "479M",
-                          "note": "MoM +4.50%"
+                          "value": "437M",
+                          "note": "MoM -8.67%"
                         },
                         {
                           "label": "Doubao (ByteDance)",
-                          "value": "136M",
-                          "note": "MoM -11.87%"
+                          "value": "125M",
+                          "note": "MoM -8.21%"
                         },
                         {
                           "label": "Nano AI (360)",
-                          "value": "105M",
-                          "note": "MoM -14.71%"
+                          "value": "99.8M",
+                          "note": "MoM -5.09%"
                         },
                         {
                           "label": "ERNIE Bot (Baidu)",
-                          "value": "67.22M",
-                          "note": "MoM +12.34%"
+                          "value": "74.07M",
+                          "note": "MoM +10.18%"
                         },
                         {
                           "label": "DeepSeek API",
-                          "value": "34.22M",
-                          "note": "MoM +10.79%"
+                          "value": "30.34M",
+                          "note": "MoM -11.33%"
                         },
                         {
                           "label": "Qwen (Alibaba)",
-                          "value": "30.99M",
-                          "note": "MoM -0.20%"
-                        },
-                        {
-                          "label": "Kimi (Moonshot AI)",
-                          "value": "29.62M",
-                          "note": "MoM -23.30%"
+                          "value": "29.63M",
+                          "note": "MoM -4.39%"
                         },
                         {
                           "label": "WorkBuddy (Tencent)",
-                          "value": "24.39M",
-                          "note": "MoM +37.51%"
+                          "value": "25.71M",
+                          "note": "MoM +5.43%"
+                        },
+                        {
+                          "label": "Kimi (Moonshot AI)",
+                          "value": "23.41M",
+                          "note": "MoM -20.97%"
                         },
                         {
                           "label": "Baidu Wenku",
-                          "value": "22.62M",
-                          "note": "MoM +10.33%"
+                          "value": "22.66M",
+                          "note": "MoM +0.18%"
                         },
                         {
                           "label": "DeepSeek Harness (DeepSeek)",
-                          "value": "19.61M",
-                          "note": "MoM +1467%"
+                          "value": "20.55M",
+                          "note": "MoM +4.82%"
                         }
                       ]
                     }
@@ -839,56 +839,56 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "As of 2026-12-10 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
+                      "note": "As of 2026-12-13 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017 (DeepSeek)",
-                          "value": "69.8T",
-                          "note": "MoM -2.6%"
+                          "value": "83.8T",
+                          "note": "MoM +20.1%"
                         },
                         {
                           "label": "GLM 5.3 Flash (Zhipu)",
-                          "value": "13.8T",
-                          "note": "MoM -4.2%"
-                        },
-                        {
-                          "label": "DS V4.1 Flash (DeepSeek)",
-                          "value": "12.6T",
-                          "note": "MoM 0.0%"
-                        },
-                        {
-                          "label": "Claude Opus 5.5 (Anthropic)",
-                          "value": "11.2T",
-                          "note": "MoM +3.7%"
-                        },
-                        {
-                          "label": "GPT-6 Luna (OpenAI)",
-                          "value": "8.01T",
-                          "note": "MoM +1.8%"
-                        },
-                        {
-                          "label": "Hy4 flash * (Tencent)",
-                          "value": "7.5T",
-                          "note": "MoM -2.1%"
-                        },
-                        {
-                          "label": "Kimi K3.1 Pro (Moonshot AI)",
-                          "value": "7.41T",
-                          "note": "MoM +10.3%"
-                        },
-                        {
-                          "label": "MiniMax M3.1 Flash (MiniMax)",
-                          "value": "4.47T",
-                          "note": "MoM +2.8%"
-                        },
-                        {
-                          "label": "Nemotron 3 Ultra (free) (NVIDIA)",
-                          "value": "4.3T",
-                          "note": "MoM -3.8%"
+                          "value": "14.7T",
+                          "note": "MoM +6.5%"
                         },
                         {
                           "label": "Muse Ember 1.1 (free) (Meta)",
-                          "value": "4.25T",
+                          "value": "14.5T",
+                          "note": "MoM New entry"
+                        },
+                        {
+                          "label": "DS V4.1 Flash (DeepSeek)",
+                          "value": "12.5T",
+                          "note": "MoM -0.8%"
+                        },
+                        {
+                          "label": "Claude Opus 5.5 (Anthropic)",
+                          "value": "11.6T",
+                          "note": "MoM +3.6%"
+                        },
+                        {
+                          "label": "Kimi K3.1 Pro (Moonshot AI)",
+                          "value": "8.42T",
+                          "note": "MoM +13.6%"
+                        },
+                        {
+                          "label": "GPT-6 Luna (OpenAI)",
+                          "value": "8.4T",
+                          "note": "MoM +4.9%"
+                        },
+                        {
+                          "label": "Hy4 flash * (Tencent)",
+                          "value": "7.2T",
+                          "note": "MoM -4.0%"
+                        },
+                        {
+                          "label": "MiniMax M3.1 Flash (MiniMax)",
+                          "value": "4.23T",
+                          "note": "MoM -5.4%"
+                        },
+                        {
+                          "label": "Amazon Ergo (Amazon)",
+                          "value": "3.85T",
                           "note": "MoM New entry"
                         }
                       ]

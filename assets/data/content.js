@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "brand": "京东科技",
     "title": "京东科技 GEO 生成式引擎优化",
     "version": "v1.0",
-    "updated": "2026-12-11",
+    "updated": "2026-12-14",
     "updatedLabel": "更新于"
   },
   "footer": {
@@ -778,57 +778,57 @@ window.SITE_DATA = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "数据月份：2026 年 10 月 · 来源：AI 产品榜（网站榜）· 国内 TOP10 · 单位：月访问量（含重复访问）。",
+                      "note": "数据月份：2026 年 11 月 · 来源：AI 产品榜（网站榜）· 国内 TOP10 · 单位：月访问量（含重复访问）。",
                       "items": [
                         {
                           "label": "DeepSeek",
-                          "value": "4.79 亿",
-                          "note": "环比 +4.50%"
+                          "value": "4.37 亿",
+                          "note": "环比 -8.67%"
                         },
                         {
                           "label": "豆包（字节）",
-                          "value": "1.36 亿",
-                          "note": "环比 -11.87%"
+                          "value": "1.25 亿",
+                          "note": "环比 -8.21%"
                         },
                         {
                           "label": "纳米AI（360）",
-                          "value": "1.05 亿",
-                          "note": "环比 -14.71%"
+                          "value": "9980 万",
+                          "note": "环比 -5.09%"
                         },
                         {
                           "label": "文心（百度）",
-                          "value": "6722 万",
-                          "note": "环比 +12.34%"
+                          "value": "7407 万",
+                          "note": "环比 +10.18%"
                         },
                         {
                           "label": "DeepSeek API",
-                          "value": "3422 万",
-                          "note": "环比 +10.79%"
+                          "value": "3034 万",
+                          "note": "环比 -11.33%"
                         },
                         {
                           "label": "千问（阿里）",
-                          "value": "3099 万",
-                          "note": "环比 -0.20%"
-                        },
-                        {
-                          "label": "Kimi（月之暗面）",
-                          "value": "2962 万",
-                          "note": "环比 -23.30%"
+                          "value": "2963 万",
+                          "note": "环比 -4.39%"
                         },
                         {
                           "label": "WorkBuddy（腾讯）",
-                          "value": "2439 万",
-                          "note": "环比 +37.51%"
+                          "value": "2571 万",
+                          "note": "环比 +5.43%"
+                        },
+                        {
+                          "label": "Kimi（月之暗面）",
+                          "value": "2341 万",
+                          "note": "环比 -20.97%"
                         },
                         {
                           "label": "百度文库",
-                          "value": "2262 万",
-                          "note": "环比 +10.33%"
+                          "value": "2266 万",
+                          "note": "环比 +0.18%"
                         },
                         {
                           "label": "DeepSeek Harness（DeepSeek）",
-                          "value": "1961 万",
-                          "note": "环比 +1467%"
+                          "value": "2055 万",
+                          "note": "环比 +4.82%"
                         }
                       ]
                     }
@@ -839,56 +839,56 @@ window.SITE_DATA = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "截至 2026-12-10 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
+                      "note": "截至 2026-12-13 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1017（DeepSeek）",
-                          "value": "69.8T",
-                          "note": "环比 -2.6%"
+                          "value": "83.8T",
+                          "note": "环比 +20.1%"
                         },
                         {
                           "label": "GLM 5.3 Flash（智谱）",
-                          "value": "13.8T",
-                          "note": "环比 -4.2%"
-                        },
-                        {
-                          "label": "DS V4.1 Flash（DeepSeek）",
-                          "value": "12.6T",
-                          "note": "环比 0.0%"
-                        },
-                        {
-                          "label": "Claude Opus 5.5（Anthropic）",
-                          "value": "11.2T",
-                          "note": "环比 +3.7%"
-                        },
-                        {
-                          "label": "GPT-6 Luna（OpenAI）",
-                          "value": "8.01T",
-                          "note": "环比 +1.8%"
-                        },
-                        {
-                          "label": "Hy4 flash *（腾讯）",
-                          "value": "7.5T",
-                          "note": "环比 -2.1%"
-                        },
-                        {
-                          "label": "Kimi K3.1 Pro（月之暗面）",
-                          "value": "7.41T",
-                          "note": "环比 +10.3%"
-                        },
-                        {
-                          "label": "MiniMax M3.1 Flash（MiniMax）",
-                          "value": "4.47T",
-                          "note": "环比 +2.8%"
-                        },
-                        {
-                          "label": "Nemotron 3 Ultra (free)（NVIDIA）",
-                          "value": "4.3T",
-                          "note": "环比 -3.8%"
+                          "value": "14.7T",
+                          "note": "环比 +6.5%"
                         },
                         {
                           "label": "Muse Ember 1.1 (free)（Meta）",
-                          "value": "4.25T",
+                          "value": "14.5T",
+                          "note": "环比 新入榜"
+                        },
+                        {
+                          "label": "DS V4.1 Flash（DeepSeek）",
+                          "value": "12.5T",
+                          "note": "环比 -0.8%"
+                        },
+                        {
+                          "label": "Claude Opus 5.5（Anthropic）",
+                          "value": "11.6T",
+                          "note": "环比 +3.6%"
+                        },
+                        {
+                          "label": "Kimi K3.1 Pro（月之暗面）",
+                          "value": "8.42T",
+                          "note": "环比 +13.6%"
+                        },
+                        {
+                          "label": "GPT-6 Luna（OpenAI）",
+                          "value": "8.4T",
+                          "note": "环比 +4.9%"
+                        },
+                        {
+                          "label": "Hy4 flash *（腾讯）",
+                          "value": "7.2T",
+                          "note": "环比 -4.0%"
+                        },
+                        {
+                          "label": "MiniMax M3.1 Flash（MiniMax）",
+                          "value": "4.23T",
+                          "note": "环比 -5.4%"
+                        },
+                        {
+                          "label": "Amazon Ergo（Amazon）",
+                          "value": "3.85T",
                           "note": "环比 新入榜"
                         }
                       ]

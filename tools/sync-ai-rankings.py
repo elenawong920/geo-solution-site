@@ -68,6 +68,8 @@ VENDOR_EN = {
     "小米": "Xiaomi",
     "MiniMax": "MiniMax",
     "NVIDIA": "NVIDIA",
+    "Meta": "Meta",
+    "Amazon": "Amazon",
     "阶跃星辰": "StepFun",
 }
 EXTRA_VENDOR = {
