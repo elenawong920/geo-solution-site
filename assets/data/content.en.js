@@ -6,7 +6,7 @@ window.SITE_DATA_EN = {
     "brand": "JD Technology",
     "title": "JD Technology GEO — Generative Engine Optimization",
     "version": "v1.0",
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "updatedLabel": "Updated"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "As of 2026-12-17 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
+                      "note": "As of 2026-12-18 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
                       "items": [
                         {
-                          "label": "DS V4.1 Flash 1017 (DeepSeek)",
-                          "value": "75T",
-                          "note": "MoM -5.7%"
-                        },
-                        {
                           "label": "DS V4.1 Flash 1214 (DeepSeek)",
-                          "value": "63.6T",
+                          "value": "85.1T",
                           "note": "MoM "
                         },
                         {
+                          "label": "DS V4.1 Flash 1017 (DeepSeek)",
+                          "value": "66.6T",
+                          "note": "MoM -11.2%"
+                        },
+                        {
                           "label": "Muse Ember 1.1 (free) (Meta)",
-                          "value": "19.8T",
-                          "note": "MoM -11.6%"
+                          "value": "16.5T",
+                          "note": "MoM -16.7%"
                         },
                         {
                           "label": "DS V4.1 Flash (DeepSeek)",
-                          "value": "12T",
-                          "note": "MoM -2.4%"
+                          "value": "11.7T",
+                          "note": "MoM -2.5%"
                         },
                         {
                           "label": "GLM 5.3 Flash (Zhipu)",
-                          "value": "11.7T",
-                          "note": "MoM -4.1%"
+                          "value": "10.6T",
+                          "note": "MoM -9.4%"
                         },
                         {
                           "label": "Claude Opus 5.5 (Anthropic)",
-                          "value": "9.67T",
-                          "note": "MoM -6.1%"
+                          "value": "9.39T",
+                          "note": "MoM -2.9%"
                         },
                         {
                           "label": "GPT-6 Luna (OpenAI)",
-                          "value": "8.69T",
-                          "note": "MoM -0.8%"
+                          "value": "8.68T",
+                          "note": "MoM -0.1%"
                         },
                         {
                           "label": "Hy4 flash * (Tencent)",
-                          "value": "6.4T",
-                          "note": "MoM -2.6%"
+                          "value": "6.36T",
+                          "note": "MoM -0.6%"
                         },
                         {
                           "label": "Kimi K3.1 Pro (Moonshot AI)",
-                          "value": "5.9T",
-                          "note": "MoM -11.0%"
+                          "value": "5.5T",
+                          "note": "MoM -6.8%"
                         },
                         {
                           "label": "Jev 1.13 (typesafe)",
-                          "value": "4.36T",
-                          "note": "MoM +0.2%"
+                          "value": "4.32T",
+                          "note": "MoM -0.9%"
                         }
                       ]
                     }
