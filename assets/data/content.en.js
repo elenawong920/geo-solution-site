@@ -35,6 +35,10 @@ window.SITE_DATA_EN = {
           {
             "text": "Rednote Diandian GEO Solution",
             "href": "xiaohongshu.html"
+          },
+          {
+            "text": "Dongdong GEO Solution",
+            "href": "dongdong.html"
           }
         ]
       },
@@ -183,6 +187,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Dongdong",
+              "href": "dongdong.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -2057,6 +2065,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -3286,6 +3298,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -3855,6 +3871,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Dongdong",
+              "href": "dongdong.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -4943,6 +4963,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -5652,6 +5676,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -6306,6 +6334,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Dongdong",
+              "href": "dongdong.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -7078,6 +7110,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Dongdong",
+              "href": "dongdong.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -8041,6 +8077,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -8975,6 +9015,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -9788,6 +9832,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -10476,6 +10524,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Dongdong",
+              "href": "dongdong.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -11222,6 +11274,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -11954,6 +12010,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -12540,6 +12600,10 @@ window.SITE_DATA_EN = {
             {
               "label": "Rednote Diandian",
               "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Dongdong",
+              "href": "dongdong.html"
             },
             {
               "label": "Pharma & Healthcare",
@@ -13161,6 +13225,10 @@ window.SITE_DATA_EN = {
               "href": "xiaohongshu.html"
             },
             {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
               "label": "Pharma & Healthcare",
               "href": "pharma.html"
             },
@@ -13721,6 +13789,500 @@ window.SITE_DATA_EN = {
               "type": "notice",
               "title": "Three things to watch",
               "desc": "(1) Pick the service items before filling the form: six for brands, three for categories; the more complete the generic fields, the sharper the diagnosis. (2) Product data must be complete: SKU in the product name, detail page link for ranking work, one brand per row. (3) The card precondition sits on your side: baseline sales and reviews, consistent brand definition across AI content and notes, and a term that actually has a card slot — without these, AI cannot surface a card."
+            }
+          ]
+        }
+      ]
+    },
+    "dongdong": {
+      "title": "Dongdong GEO Solution",
+      "nav": [
+        {
+          "label": "Where Users Ask",
+          "href": "#where"
+        },
+        {
+          "label": "Open Mechanism",
+          "href": "#open"
+        },
+        {
+          "label": "Brand Co-build",
+          "href": "#build"
+        },
+        {
+          "label": "Knowledge Prep",
+          "href": "#prep"
+        },
+        {
+          "label": "GEO Link",
+          "href": "#relation"
+        },
+        {
+          "label": "Metrics & Terms",
+          "href": "#eval"
+        },
+        {
+          "label": "How to Start",
+          "href": "#start"
+        },
+        {
+          "label": "Solutions",
+          "href": "#",
+          "menu": [
+            {
+              "label": "Domestic GEO",
+              "href": "index.html"
+            },
+            {
+              "label": "Overseas GEO",
+              "href": "overseas.html"
+            },
+            {
+              "label": "Enterprise Platform",
+              "href": "platform.html"
+            },
+            {
+              "label": "Rednote Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Dongdong",
+              "href": "dongdong.html"
+            },
+            {
+              "label": "Pharma & Healthcare",
+              "href": "pharma.html"
+            },
+            {
+              "label": "Finance & Insurance",
+              "href": "insurance.html"
+            },
+            {
+              "label": "Education & Training",
+              "href": "education.html"
+            },
+            {
+              "label": "Local Services",
+              "href": "local.html"
+            },
+            {
+              "label": "FMCG",
+              "href": "fmcg.html"
+            },
+            {
+              "label": "Culture & Tourism",
+              "href": "tourism.html"
+            },
+            {
+              "label": "Industrial & B2B",
+              "href": "industrial.html"
+            },
+            {
+              "label": "3C & Appliances",
+              "href": "appliance.html"
+            },
+            {
+              "label": "Skincare & Cosmetics",
+              "href": "beauty.html"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "kicker": "JD · Dongdong AI Shopping Assistant × Brand Co-build",
+          "title": [
+            "Put Brand Knowledge",
+            "Inside Dongdong’s Answers"
+          ],
+          "accentLines": [
+            1
+          ],
+          "desc": "Shoppers ask Dongdong whether a unit is too windy for a small flat, or which phone to buy in a sale. Behind every answer sits one question: can the brand’s knowledge be used?",
+          "sub": "JD Technology GEO × Dongdong · brand and partner edition · 2026.12",
+          "buttons": [
+            {
+              "label": "Where users ask",
+              "href": "#where"
+            },
+            {
+              "label": "How brands co-build",
+              "href": "#build",
+              "style": "ghost"
+            }
+          ],
+          "meta": [
+            {
+              "value": "4",
+              "label": "Entry points where users ask"
+            },
+            {
+              "value": "3",
+              "label": "Assets: knowledge base / Skill / Agent"
+            },
+            {
+              "value": "3",
+              "label": "Separate gates: delivery / pilot / launch"
+            },
+            {
+              "value": "1 scenario",
+              "label": "Prove one before expanding"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "where",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Entry Points",
+              "title": "Where Users Meet Dongdong",
+              "desc": "Dongdong sits inside product pages, channel pages and in-chat recommendations. Position changes how the question is asked and how the answer looks."
+            },
+            {
+              "type": "gallery",
+              "layout": "quad",
+              "items": [
+                {
+                  "src": "assets/img/dongdong-ask.jpg",
+                  "alt": "Asking Dongdong inside the Q&A block on a product page",
+                  "cap": "<b>① Product Q&A</b>　Inside “Ask everyone” a shopper can @Dongdong directly — the answer arrives before buyers reply."
+                },
+                {
+                  "src": "assets/img/dongdong-answer.jpg",
+                  "alt": "Dongdong answer with cited buyer Q&A and reviews",
+                  "cap": "<b>② What an answer looks like</b>　It ends with cited sources — real buyer Q&A and reviews — plus product summary and comparison shortcuts."
+                },
+                {
+                  "src": "assets/img/dongdong-skill.jpg",
+                  "alt": "PC build page with the Dongdong entry and a category skill",
+                  "cap": "<b>③ Category skills</b>　The Dongdong icon beside the main image opens a chat; above the input sit category skills such as “Build Master”."
+                },
+                {
+                  "src": "assets/img/dongdong-compare.jpg",
+                  "alt": "Dongdong comparing phones with models, prices and buy buttons",
+                  "cap": "<b>④ In-chat display</b>　One question returns several candidates side by side with prices and buy buttons — and follow-ups."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "Entry",
+                "How users ask",
+                "Answer shape"
+              ],
+              "rows": [
+                [
+                  "Product Q&A",
+                  "Tap ask in “Ask everyone”, @Dongdong with their situation",
+                  "Answers first, with buyer Q&A and reviews as sources"
+                ],
+                [
+                  "Channel and campaigns",
+                  "Start from suggested questions, or ask about sale rules",
+                  "Theme cards plus product cards around rules and selection"
+                ],
+                [
+                  "Category pages",
+                  "Enter from the icon on the main image, use category skills",
+                  "Category skills such as Build Master or product summary"
+                ],
+                [
+                  "In conversation",
+                  "Describe a need (“order me a milk tea”, “hotpot for six”)",
+                  "Find by need, follow up on one item, compare several, one-tap buy"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "Sample screens from the product manual. Actual placement varies by version, campaign and product; payment does not guarantee display."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "open",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Open Mechanism",
+              "title": "What Dongdong Opens Up",
+              "desc": "Dongdong exposes shopping assistance to internal scenarios through an open mechanism: app teams define the entry, capability teams supply answers, tools fetch data and render cards."
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "App side",
+                  "title": "Where it enters",
+                  "desc": "Channel, campaign and category teams define the scenario with the platform and configure available skills and reply scope.",
+                  "list": [
+                    "The same question can behave differently by entry point"
+                  ]
+                },
+                {
+                  "no": "Capability side",
+                  "title": "How it answers",
+                  "desc": "Internal teams can write standard steps as a Skill for Dongdong to run, or evaluate a sub-agent when code is needed.",
+                  "list": [
+                    "Brands can supply domain knowledge; access is assessed by the project team"
+                  ]
+                },
+                {
+                  "no": "Tools and display",
+                  "title": "How it sells",
+                  "desc": "Tools query business data and front-end cards show products; lists, bundles and content cards are being explored.",
+                  "list": [
+                    "Which format a category can use still needs confirmation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Scope, plainly",
+              "desc": "In-app AI does not yet cover every user or product. Brand participation is assessed by the platform for entry, reply scope and display format — buying in does not place you live."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "build",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Brand Co-build",
+              "title": "Turning Brand Knowledge Into Buying Advice",
+              "desc": "JD Technology works with the brand and category buyers to turn product material into verifiable facts, then designs the rules that drive advice. Three layers answer three questions."
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "Knowledge base",
+                  "title": "“What is the basis?”",
+                  "desc": "Organise brand material, specs, applicable scenarios and pairing; tag every key fact with source, model and update date.",
+                  "list": [
+                    "Write checkable parameters and conditions, not “premium quality”"
+                  ]
+                },
+                {
+                  "no": "Skill",
+                  "title": "“What to ask next?”",
+                  "desc": "Turn expert steps into testable flows: learn wearing preference first, then check the size chart; keep asking when evidence is missing.",
+                  "list": [
+                    "Trigger conditions, follow-up list, cases where advice must stop"
+                  ]
+                },
+                {
+                  "no": "Agent",
+                  "title": "“How to finish a multi-step task?”",
+                  "desc": "Coordinate knowledge lookup, selection and product matching; whether a sub-agent is needed depends on task complexity.",
+                  "list": [
+                    "From single answers to multi-step shopping tasks"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Open boundary",
+              "desc": "Dongdong runs on an internal open mechanism for now. Brands join through project co-build, and actual access and display are assessed."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "prep",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Knowledge Prep",
+              "title": "Four Sets of Material a Brand Prepares",
+              "desc": "Take one jacket: every piece of buying advice should trace back to evidence. The brand confirms facts, buyers check products, JD Technology compiles the knowledge template."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Category",
+                "What to provide",
+                "Who owns it"
+              ],
+              "rows": [
+                [
+                  "01 Brand and technology",
+                  "Official spec sheets, technical notes and conditions; separate verifiable parameters from marketing copy",
+                  "Brand provides; JD Technology organises"
+                ],
+                [
+                  "02 Product and SKU",
+                  "Style code, size, colour, fabric and JD SKU, checked one by one against the product page",
+                  "Brand provides; category buyers check"
+                ],
+                [
+                  "03 Scenario and fit",
+                  "Fit, wearing preference and use cases; state the basis and limits of size advice",
+                  "Brand supplies expertise"
+                ],
+                [
+                  "04 Service and upkeep",
+                  "Instructions, warranty terms and FAQs; name a reviewer and record version and date",
+                  "Update responsibility agreed"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "Access standards, coverage and update method are confirmed separately."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "relation",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "GEO Link",
+              "title": "One Brand Document, Two Services",
+              "desc": "Take “what size of this jacket do I need”: external GEO and the Dongdong exploration can share one approved body of product knowledge, each doing its own job."
+            },
+            {
+              "type": "flow",
+              "items": [
+                {
+                  "no": "GEO service",
+                  "title": "Get the facts straight",
+                  "desc": "Start from real questions, check descriptions and spec sheets, write reusable Q&A"
+                },
+                {
+                  "no": "Dongdong exploration",
+                  "title": "Turn facts into steps",
+                  "desc": "Split into facts to ask for, conditions to judge, and cases where advice must stop"
+                },
+                {
+                  "no": "Product matching",
+                  "title": "Check advice lands on a product",
+                  "desc": "Buyers map models, check each candidate, log missing or conflicting information"
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "An important boundary",
+              "desc": "External GEO results do not sync automatically into in-app AI. Knowledge access, skill invocation and product display each need separate assessment — one document, two acceptance processes."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "eval",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Metrics",
+              "title": "How to Tell Whether the Advice Is Useful",
+              "desc": "First check answer quality against agreed reference answers; then watch user behaviour if it goes live. Sample, threshold and reviewer are set before start."
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "Knowledge quality",
+                  "title": "Key-field completeness",
+                  "desc": "SKUs with every required field and a valid source ÷ sampled SKUs. Missing, stale or conflicting material is listed separately.",
+                  "list": []
+                },
+                {
+                  "no": "Advice quality",
+                  "title": "Accuracy and mis-recommendations",
+                  "desc": "Cases matching the reference answer ÷ all test cases. Cases where a product is wrongly recommended are listed and re-tested before expansion.",
+                  "list": []
+                },
+                {
+                  "no": "User behaviour",
+                  "title": "Clicks and purchases",
+                  "desc": "Only where permitted and data is available: sessions with a product click over sessions shown, and orders in the agreed window; no increment claimed without a control.",
+                  "list": []
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Terms and boundary",
+              "desc": "Dongdong does not charge brands directly at this stage: agreed exploration work is included in the GEO service fee, while Skill or sub-agent development and integration are quoted separately and accepted by milestone. Payment does not guarantee access, launch, exposure, rank or sales — advice follows user needs and verifiable facts, and unsuitable products must still be excluded even for co-building brands."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "start",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "How to Start",
+              "title": "Start With One Real Buying Problem",
+              "desc": "Each of the four parties brings one thing; prove a single scenario first, then decide whether to expand categories."
+            },
+            {
+              "type": "flow",
+              "items": [
+                {
+                  "no": "Brand and partner",
+                  "title": "Bring the question and the evidence",
+                  "desc": "Typical phrasings, audience, budget; authorised material, product list, limits and a reviewer"
+                },
+                {
+                  "no": "Buyers and JD Technology",
+                  "title": "Check products, propose the plan",
+                  "desc": "Confirm product scope and model mapping; compile knowledge, design test items, state contract items"
+                },
+                {
+                  "no": "Dongdong team",
+                  "title": "Assess access, review together",
+                  "desc": "Assess knowledge access, skill calls and display; prove one scenario before scaling"
+                },
+                {
+                  "no": "Three common questions",
+                  "title": "Cost · delivery · ranking",
+                  "desc": "Does GEO cover it / what if it cannot go live / does paying win priority"
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "Asked before signing",
+                "Answer"
+              ],
+              "rows": [
+                [
+                  "We already bought GEO — is this extra?",
+                  "Check whether the contract includes the Dongdong exploration; included work is not billed twice; new development is quoted first and starts on confirmation"
+                ],
+                [
+                  "If it cannot go live, what do we get?",
+                  "Accept completed work per contract: an insight-only engagement delivers the report; an agreed scenario assessment delivers the knowledge template, mock Q&A and an access checklist"
+                ],
+                [
+                  "Will paying get my products recommended first?",
+                  "No. Advice follows user needs and verifiable facts, and unsuitable products are excluded even for co-building brands"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "For the first call, bring: one user question + one set of representative products + one authoritative document + one business owner."
             }
           ]
         }
