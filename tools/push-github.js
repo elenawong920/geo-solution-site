@@ -38,7 +38,7 @@ const ITEMS = [
   'index.html', 'overseas.html', 'insight.html', 'pharma.html',
   'insurance.html', 'tourism.html', 'industrial.html', 'appliance.html',
   'beauty.html', 'platform.html', 'api.html', 'chatgpt-ads.html', 'education.html',
-  'local.html', 'fmcg.html', 'xiaohongshu.html', 'dongdong.html', '.nojekyll',
+  'local.html', 'fmcg.html', 'xiaohongshu.html', '.nojekyll',
   'README.md', '微信打开方案.md',
   'assets', 'tools'
 ];
@@ -144,7 +144,12 @@ const STALE = [
   'assets/img/ap-answer-laundry.jpg',   /* 未采用 */
   'assets/img/aidoctor-entry.jpg',      /* 大为医生区块未过市场，2026-12-09 撤下（本地归档 tools/archive/img/） */
   'assets/img/aidoctor-chat.jpg',
-  'assets/img/aidoctor-buy.jpg'
+  'assets/img/aidoctor-buy.jpg',
+  'dongdong.html',                       /* 东东改为邀请制，2026-12-19 下架（归档在项目 .archive/，不入仓库） */
+  'assets/img/dongdong-ask.jpg',
+  'assets/img/dongdong-answer.jpg',
+  'assets/img/dongdong-skill.jpg',
+  'assets/img/dongdong-compare.jpg'
 ];
 let staleRemoved = 0;
 for (const rel of STALE) {

@@ -35,10 +35,6 @@ window.SITE_DATA = {
           {
             "text": "红书点点 GEO 解决方案",
             "href": "xiaohongshu.html"
-          },
-          {
-            "text": "东东 GEO 解决方案",
-            "href": "dongdong.html"
           }
         ]
       },
@@ -187,10 +183,6 @@ window.SITE_DATA = {
             {
               "label": "红书点点",
               "href": "xiaohongshu.html"
-            },
-            {
-              "label": "东东",
-              "href": "dongdong.html"
             },
             {
               "label": "医药健康",
@@ -2065,10 +2057,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -3298,10 +3286,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -3871,10 +3855,6 @@ window.SITE_DATA = {
             {
               "label": "红书点点",
               "href": "xiaohongshu.html"
-            },
-            {
-              "label": "东东",
-              "href": "dongdong.html"
             },
             {
               "label": "医药健康",
@@ -4963,10 +4943,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -5676,10 +5652,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -6334,10 +6306,6 @@ window.SITE_DATA = {
             {
               "label": "红书点点",
               "href": "xiaohongshu.html"
-            },
-            {
-              "label": "东东",
-              "href": "dongdong.html"
             },
             {
               "label": "医药健康",
@@ -7110,10 +7078,6 @@ window.SITE_DATA = {
             {
               "label": "红书点点",
               "href": "xiaohongshu.html"
-            },
-            {
-              "label": "东东",
-              "href": "dongdong.html"
             },
             {
               "label": "医药健康",
@@ -8077,10 +8041,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -9015,10 +8975,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -9832,10 +9788,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -10524,10 +10476,6 @@ window.SITE_DATA = {
             {
               "label": "红书点点",
               "href": "xiaohongshu.html"
-            },
-            {
-              "label": "东东",
-              "href": "dongdong.html"
             },
             {
               "label": "医药健康",
@@ -11274,10 +11222,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -12010,10 +11954,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -12600,10 +12540,6 @@ window.SITE_DATA = {
             {
               "label": "红书点点",
               "href": "xiaohongshu.html"
-            },
-            {
-              "label": "东东",
-              "href": "dongdong.html"
             },
             {
               "label": "医药健康",
@@ -13225,10 +13161,6 @@ window.SITE_DATA = {
               "href": "xiaohongshu.html"
             },
             {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
               "label": "医药健康",
               "href": "pharma.html"
             },
@@ -13789,500 +13721,6 @@ window.SITE_DATA = {
               "type": "notice",
               "title": "三件事请您留意",
               "desc": "① 先选服务项再填表：品牌表 6 项、品类表 3 项，认准颜色表头；黑色表头的通用信息越全，诊断越准。② 商品信息给全：商品名带 SKU，做商品排名的附上详情页链接；品牌名唯一、多品牌分行。③ 商品卡的前提在您这边：商品有无基础销量与评价、AI 内容与笔记对品牌的定义是否一致、词根本身是否带商品卡位——这三条不成立，AI 弹不出卡片。"
-            }
-          ]
-        }
-      ]
-    },
-    "dongdong": {
-      "title": "东东 GEO 解决方案",
-      "nav": [
-        {
-          "label": "在哪问",
-          "href": "#where"
-        },
-        {
-          "label": "开放机制",
-          "href": "#open"
-        },
-        {
-          "label": "品牌共建",
-          "href": "#build"
-        },
-        {
-          "label": "知识准备",
-          "href": "#prep"
-        },
-        {
-          "label": "与 GEO",
-          "href": "#relation"
-        },
-        {
-          "label": "评估与权益",
-          "href": "#eval"
-        },
-        {
-          "label": "合作启动",
-          "href": "#start"
-        },
-        {
-          "label": "解决方案",
-          "href": "#",
-          "menu": [
-            {
-              "label": "国内 GEO",
-              "href": "index.html"
-            },
-            {
-              "label": "海外 GEO",
-              "href": "overseas.html"
-            },
-            {
-              "label": "企业级中台",
-              "href": "platform.html"
-            },
-            {
-              "label": "红书点点",
-              "href": "xiaohongshu.html"
-            },
-            {
-              "label": "东东",
-              "href": "dongdong.html"
-            },
-            {
-              "label": "医药健康",
-              "href": "pharma.html"
-            },
-            {
-              "label": "金融保险",
-              "href": "insurance.html"
-            },
-            {
-              "label": "教育培训",
-              "href": "education.html"
-            },
-            {
-              "label": "本地生活",
-              "href": "local.html"
-            },
-            {
-              "label": "快消品",
-              "href": "fmcg.html"
-            },
-            {
-              "label": "文化旅游",
-              "href": "tourism.html"
-            },
-            {
-              "label": "工业品与 B2B",
-              "href": "industrial.html"
-            },
-            {
-              "label": "3C 家电",
-              "href": "appliance.html"
-            },
-            {
-              "label": "护肤彩妆",
-              "href": "beauty.html"
-            }
-          ]
-        }
-      ],
-      "sections": [
-        {
-          "type": "hero",
-          "kicker": "京东 · 东东 AI 导购 × 品牌共建",
-          "title": [
-            "让品牌知识",
-            "进到东东的回答里"
-          ],
-          "accentLines": [
-            1
-          ],
-          "desc": "用户在商品页问「小户型会不会风太强」，在频道问「大促怎么选手机」。东东给出的每一句建议背后，是品牌的知识能不能被用上。",
-          "sub": "京东科技 GEO × 东东 · 品牌与服务商交流版 · 2026.12",
-          "buttons": [
-            {
-              "label": "用户在哪问到东东",
-              "href": "#where"
-            },
-            {
-              "label": "品牌共建怎么做",
-              "href": "#build",
-              "style": "ghost"
-            }
-          ],
-          "meta": [
-            {
-              "value": "4 类",
-              "label": "用户提问入口"
-            },
-            {
-              "value": "3 种",
-              "label": "共建物：知识库 / Skill / Agent"
-            },
-            {
-              "value": "3 个",
-              "label": "独立节点：交付 / 实验 / 上线"
-            },
-            {
-              "value": "单场景",
-              "label": "先验证一个场景再扩"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "id": "where",
-          "blocks": [
-            {
-              "type": "secHead",
-              "kicker": "入口",
-              "title": "用户在哪问到东东",
-              "desc": "东东已经接进商品详情、频道活动和对话内推荐。位置不同，问题的问法和回答的形态也不一样。"
-            },
-            {
-              "type": "gallery",
-              "layout": "quad",
-              "items": [
-                {
-                  "src": "assets/img/dongdong-ask.jpg",
-                  "alt": "商品详情页「问大家」里的东东提问入口",
-                  "cap": "<b>① 商详问答</b>　商品页「问大家」里可以直接 @东东 提问，买家还没回复，东东先答。"
-                },
-                {
-                  "src": "assets/img/dongdong-answer.jpg",
-                  "alt": "东东的回答与回答参考来源：买家问答与评价",
-                  "cap": "<b>② 答案长什么样</b>　回答末尾列出「回答参考来源」：真实买家问答与评价，下方还接「商品总结 / 商品对比」。"
-                },
-                {
-                  "src": "assets/img/dongdong-skill.jpg",
-                  "alt": "组装电脑商品页，主图左侧东东入口与装机大师等快捷技能",
-                  "cap": "<b>③ 品类商详的技能</b>　主图左侧的东东图标发起咨询，输入框上方是品类专属技能（如「装机大师」）。"
-                },
-                {
-                  "src": "assets/img/dongdong-compare.jpg",
-                  "alt": "东东对话里比较多款手机，列出型号、价格与购买按钮",
-                  "cap": "<b>④ 对话内展示</b>　一次问清需求，回答里并排列出多款候选，带价格与「购买」按钮，可继续追问。"
-                }
-              ]
-            },
-            {
-              "type": "table",
-              "head": [
-                "入口",
-                "用户怎么问",
-                "回答形态"
-              ],
-              "rows": [
-                [
-                  "商详问答",
-                  "在「问大家」点提问，@东东 说自己的情况",
-                  "先回答，附买家问答与评价作参考来源"
-                ],
-                [
-                  "频道与活动",
-                  "从频道推荐问题开始，或在大促专题问优惠规则",
-                  "主题卡片 + 商品卡，围绕规则与选品"
-                ],
-                [
-                  "品类商详",
-                  "从主图左侧东东头像进入，用品类快捷技能",
-                  "品类专属技能（装机大师、商品总结等）"
-                ],
-                [
-                  "对话内",
-                  "描述一个需求（如「帮我点个奶茶」「六个人吃火锅」）",
-                  "按需求找商品、单品追问、多款对比与一键购买"
-                ]
-              ],
-              "numCols": [
-                0
-              ],
-              "stack": true,
-              "note": "以上为手册界面示例。实际可见位置因版本、活动和商品而异；付费不保证展示。"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "id": "open",
-          "blocks": [
-            {
-              "type": "secHead",
-              "kicker": "开放机制",
-              "title": "东东开放了哪些能力",
-              "desc": "东东通过内部开放机制让不同业务场景使用导购能力：应用方定义入口，能力方提供回答，工具负责查数与展示。"
-            },
-            {
-              "type": "cards",
-              "cols": 3,
-              "items": [
-                {
-                  "no": "应用方",
-                  "title": "从哪里进入",
-                  "desc": "频道、活动与品类商详的业务团队按入口定义场景，与平台配置可用技能和回复范围。",
-                  "list": [
-                    "同一个问题从不同入口进入，可用能力可能不同"
-                  ]
-                },
-                {
-                  "no": "能力方",
-                  "title": "如何回答",
-                  "desc": "内部产研可把标准步骤写成 Skill 由东东执行；需要独立代码处理复杂任务时，评估接入子 Agent。",
-                  "list": [
-                    "品牌可提供专业知识，由项目团队评估接入"
-                  ]
-                },
-                {
-                  "no": "工具与展示",
-                  "title": "如何选购",
-                  "desc": "工具可查业务数据，前端卡片展示商品；已探索清单、礼包与内容式展示。",
-                  "list": [
-                    "具体品类能用哪种形式仍需确认"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "notice",
-              "title": "范围说清楚",
-              "desc": "站内 AI 尚未覆盖所有用户和商品。品牌参与共建，具体入口、回复范围及展示形式由平台评估——不是买了就能上线。"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "id": "build",
-          "blocks": [
-            {
-              "type": "secHead",
-              "kicker": "品牌共建",
-              "title": "品牌知识如何变成选购建议",
-              "desc": "京东科技联合品牌与采销，把商品资料整理成可核验的事实，再设计导购判断规则。三层东西，回答三个不同的问题。"
-            },
-            {
-              "type": "cards",
-              "cols": 3,
-              "items": [
-                {
-                  "no": "知识库",
-                  "title": "回答「依据是什么」",
-                  "desc": "整理品牌资料、商品规格、适用场景和搭配关系；每条关键事实标注来源、适用型号和更新时间。",
-                  "list": [
-                    "不写「高端好物」，写可核验的参数与条件"
-                  ]
-                },
-                {
-                  "no": "Skill · 专项技能",
-                  "title": "回答「下一步问什么」",
-                  "desc": "把专家经验写成可测试的步骤：先了解穿着偏好，再查尺码表；缺少依据时继续追问。",
-                  "list": [
-                    "判断条件、追问清单、停止推荐的情形"
-                  ]
-                },
-                {
-                  "no": "Agent · 导购助手",
-                  "title": "探索「如何完成多步任务」",
-                  "desc": "按用户需求协调知识查询、选品和商品匹配；是否需要子 Agent 取决于任务复杂度和接入评估。",
-                  "list": [
-                    "从单一回答走向多步选购任务"
-                  ]
-                }
-              ]
-            },
-            {
-              "type": "notice",
-              "title": "开放边界",
-              "desc": "东东现阶段以内部开放为基础。品牌通过项目共建参与，实际接入与展示方式需评估。"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "id": "prep",
-          "blocks": [
-            {
-              "type": "secHead",
-              "kicker": "知识准备",
-              "title": "品牌要准备哪四类资料",
-              "desc": "以一件外套为例：让每条选购建议都能找到依据。品牌确认事实，采销核对商品，京东科技整理成知识样表。"
-            },
-            {
-              "type": "table",
-              "head": [
-                "类别",
-                "要提供什么",
-                "谁负责"
-              ],
-              "rows": [
-                [
-                  "01 品牌与技术",
-                  "官方规格书、技术说明及适用条件；区分可验证参数与宣传语",
-                  "品牌提供，京东科技整理"
-                ],
-                [
-                  "02 产品与商品",
-                  "款号、尺码、颜色、面料与京东 SKU，逐一核对商品页",
-                  "品牌提供，采销核对"
-                ],
-                [
-                  "03 场景与搭配",
-                  "版型、穿着偏好和使用场景；说明尺码建议的依据与局限",
-                  "品牌提供专家经验"
-                ],
-                [
-                  "04 服务与维护",
-                  "使用说明、质保政策、常见问题；指定审核人并记录版本与更新日期",
-                  "双方约定更新责任"
-                ]
-              ],
-              "numCols": [
-                0
-              ],
-              "stack": true,
-              "note": "接入标准、覆盖范围和更新方式需单独确认。"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "id": "relation",
-          "blocks": [
-            {
-              "type": "secHead",
-              "kicker": "与 GEO 的关系",
-              "title": "一份品牌资料，怎么用于两种服务",
-              "desc": "以「这款外套我该买多大」为例：站外 GEO 与东东探索可以共用一份经审核的商品知识，但各有各的活。"
-            },
-            {
-              "type": "flow",
-              "items": [
-                {
-                  "no": "GEO 服务",
-                  "title": "把事实整理清楚",
-                  "desc": "从用户常问的问题入手，核对说明与规格表，写进可复用的问答"
-                },
-                {
-                  "no": "东东探索",
-                  "title": "把事实变成对话步骤",
-                  "desc": "拆成需要追问的信息、可直接判断的条件、必须停止推荐的情形"
-                },
-                {
-                  "no": "商品匹配验证",
-                  "title": "检查建议能否落到商品",
-                  "desc": "采销协助型号对应，逐条核验候选商品，记录缺失或冲突"
-                }
-              ]
-            },
-            {
-              "type": "notice",
-              "title": "重要边界",
-              "desc": "站外 GEO 的优化成果不会自动同步至站内 AI。知识接入、技能调用和商品展示均需单独评估——同一份资料，两套验收。"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "id": "eval",
-          "blocks": [
-            {
-              "type": "secHead",
-              "kicker": "效果评估",
-              "title": "怎样判断导购建议是否有用",
-              "desc": "先对照双方确认的标准答案验证建议质量；有条件上线后，再观察用户行为。启动前约定样本、阈值和验收人。"
-            },
-            {
-              "type": "cards",
-              "cols": 3,
-              "items": [
-                {
-                  "no": "知识质量",
-                  "title": "关键字段完整率",
-                  "desc": "具备全部必填字段和有效来源的 SKU 数 ÷ 样本 SKU 数。缺失、过期或冲突的资料单独列出。",
-                  "list": []
-                },
-                {
-                  "no": "导购质量",
-                  "title": "判断正确率与误荐数",
-                  "desc": "判断符合标准答案的用例数 ÷ 全部测试用例数。单列不适用商品的误荐，修复并复测通过后再扩大范围。",
-                  "list": []
-                },
-                {
-                  "no": "用户行为",
-                  "title": "商品点击与后续购买",
-                  "desc": "仅在获准且数据可用时，观察商品点击会话占展示会话的比例，以及约定窗口内的下单情况；无对照时不推断增量。",
-                  "list": []
-                }
-              ]
-            },
-            {
-              "type": "notice",
-              "title": "付费权益与边界",
-              "desc": "东东现阶段不直接向品牌收费：约定的探索工作计入 GEO 服务费，涉及 Skill 或子 Agent 开发、接口联调时另行报价、按里程碑验收。付费不保证接入、上线、曝光、推荐顺位或成交——导购建议依据用户需求和可核实的信息，即使品牌参与共建，也应排除不适合的商品。"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "id": "start",
-          "blocks": [
-            {
-              "type": "secHead",
-              "kicker": "合作启动",
-              "title": "从一个真实的选购难题开始",
-              "desc": "四方各出一件事，先把一个场景跑通，再决定要不要扩品类。"
-            },
-            {
-              "type": "flow",
-              "items": [
-                {
-                  "no": "品牌与服务商",
-                  "title": "带来问题和依据",
-                  "desc": "典型问法、目标人群、预算范围；授权资料、商品清单、限制条件及审核联系人"
-                },
-                {
-                  "no": "采销与京东科技",
-                  "title": "核对商品，提出方案",
-                  "desc": "确认商品范围与型号映射；整理知识、设计样题，明确合同内权益与可选开发项"
-                },
-                {
-                  "no": "东东项目团队",
-                  "title": "评估接入，共同复盘",
-                  "desc": "评估知识接入、技能调用与商品展示；先验证一个场景，再按结果扩展"
-                },
-                {
-                  "no": "品牌常见三问",
-                  "title": "费用 · 交付 · 推荐",
-                  "desc": "已买 GEO 是否加钱 / 无法上线拿到什么 / 付费是否优先推荐"
-                }
-              ]
-            },
-            {
-              "type": "table",
-              "head": [
-                "签约前常问",
-                "回答"
-              ],
-              "rows": [
-                [
-                  "已经买了 GEO，还要加钱吗",
-                  "先看合同是否包含东东探索，已包含的工作不重复收费；新增开发需求先报价、确认后启动"
-                ],
-                [
-                  "如果无法上线，能拿到什么",
-                  "按合同验收已完成成果：只买洞察交付报告；另约定场景评估则给知识样表、模拟问答与接入条件清单"
-                ],
-                [
-                  "付费后，会优先推荐我的商品吗",
-                  "不会因付费获得推荐优先权。建议依据用户需求和可核实信息，并排除不适合的商品"
-                ]
-              ],
-              "numCols": [
-                0
-              ],
-              "stack": true,
-              "note": "首轮沟通请准备：一个用户问题 + 一组代表商品 + 一份权威资料 + 一位业务负责人。"
             }
           ]
         }
