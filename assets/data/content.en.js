@@ -6,7 +6,7 @@ window.SITE_DATA_EN = {
     "brand": "JD Technology",
     "title": "JD Technology GEO — Generative Engine Optimization",
     "version": "v1.0",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "updatedLabel": "Updated"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "As of 2026-12-25 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
+                      "note": "As of 2026-12-26 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1214 (DeepSeek)",
-                          "value": "107T",
-                          "note": "MoM -2.7%"
+                          "value": "110T",
+                          "note": "MoM +2.8%"
                         },
                         {
                           "label": "DS V4.1 Flash 1017 (DeepSeek)",
-                          "value": "31.4T",
-                          "note": "MoM -7.1%"
+                          "value": "29.6T",
+                          "note": "MoM -5.7%"
                         },
                         {
                           "label": "DS V4.1 Flash (DeepSeek)",
-                          "value": "11T",
-                          "note": "MoM -1.8%"
-                        },
-                        {
-                          "label": "GPT-6 Luna (OpenAI)",
-                          "value": "7.28T",
-                          "note": "MoM -4.3%"
-                        },
-                        {
-                          "label": "GLM 5.3 Flash (Zhipu)",
-                          "value": "6.6T",
-                          "note": "MoM -3.6%"
-                        },
-                        {
-                          "label": "Muse Ember 1.1 (Meta)",
-                          "value": "6.36T",
-                          "note": "MoM +0.8%"
-                        },
-                        {
-                          "label": "Claude Opus 5.5 (Anthropic)",
-                          "value": "5.85T",
-                          "note": "MoM -13.5%"
+                          "value": "10.7T",
+                          "note": "MoM -2.7%"
                         },
                         {
                           "label": "Hy4.1 flash * (Tencent)",
-                          "value": "5.5T",
-                          "note": "MoM New entry"
+                          "value": "9.64T",
+                          "note": "MoM "
+                        },
+                        {
+                          "label": "GPT-6 Luna (OpenAI)",
+                          "value": "7.39T",
+                          "note": "MoM +1.5%"
+                        },
+                        {
+                          "label": "GLM 5.3 Flash (Zhipu)",
+                          "value": "6.54T",
+                          "note": "MoM -0.9%"
+                        },
+                        {
+                          "label": "Muse Ember 1.1 (Meta)",
+                          "value": "6.48T",
+                          "note": "MoM +1.9%"
+                        },
+                        {
+                          "label": "Claude Opus 5.5 (Anthropic)",
+                          "value": "5.22T",
+                          "note": "MoM -10.8%"
                         },
                         {
                           "label": "Kimi K3.1 Pro (Moonshot AI)",
-                          "value": "5.09T",
-                          "note": "MoM +1.2%"
+                          "value": "5.16T",
+                          "note": "MoM +1.4%"
                         },
                         {
                           "label": "Hy4 flash (Tencent)",
-                          "value": "4.89T",
-                          "note": "MoM -16.3%"
+                          "value": "4.17T",
+                          "note": "MoM -14.7%"
                         }
                       ]
                     }

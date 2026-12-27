@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "brand": "京东科技",
     "title": "京东科技 GEO 生成式引擎优化",
     "version": "v1.0",
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "updatedLabel": "更新于"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "截至 2026-12-25 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
+                      "note": "截至 2026-12-26 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1214（DeepSeek）",
-                          "value": "107T",
-                          "note": "环比 -2.7%"
+                          "value": "110T",
+                          "note": "环比 +2.8%"
                         },
                         {
                           "label": "DS V4.1 Flash 1017（DeepSeek）",
-                          "value": "31.4T",
-                          "note": "环比 -7.1%"
+                          "value": "29.6T",
+                          "note": "环比 -5.7%"
                         },
                         {
                           "label": "DS V4.1 Flash（DeepSeek）",
-                          "value": "11T",
-                          "note": "环比 -1.8%"
-                        },
-                        {
-                          "label": "GPT-6 Luna（OpenAI）",
-                          "value": "7.28T",
-                          "note": "环比 -4.3%"
-                        },
-                        {
-                          "label": "GLM 5.3 Flash（智谱）",
-                          "value": "6.6T",
-                          "note": "环比 -3.6%"
-                        },
-                        {
-                          "label": "Muse Ember 1.1（Meta）",
-                          "value": "6.36T",
-                          "note": "环比 +0.8%"
-                        },
-                        {
-                          "label": "Claude Opus 5.5（Anthropic）",
-                          "value": "5.85T",
-                          "note": "环比 -13.5%"
+                          "value": "10.7T",
+                          "note": "环比 -2.7%"
                         },
                         {
                           "label": "Hy4.1 flash *（腾讯）",
-                          "value": "5.5T",
-                          "note": "环比 新入榜"
+                          "value": "9.64T",
+                          "note": "环比 "
+                        },
+                        {
+                          "label": "GPT-6 Luna（OpenAI）",
+                          "value": "7.39T",
+                          "note": "环比 +1.5%"
+                        },
+                        {
+                          "label": "GLM 5.3 Flash（智谱）",
+                          "value": "6.54T",
+                          "note": "环比 -0.9%"
+                        },
+                        {
+                          "label": "Muse Ember 1.1（Meta）",
+                          "value": "6.48T",
+                          "note": "环比 +1.9%"
+                        },
+                        {
+                          "label": "Claude Opus 5.5（Anthropic）",
+                          "value": "5.22T",
+                          "note": "环比 -10.8%"
                         },
                         {
                           "label": "Kimi K3.1 Pro（月之暗面）",
-                          "value": "5.09T",
-                          "note": "环比 +1.2%"
+                          "value": "5.16T",
+                          "note": "环比 +1.4%"
                         },
                         {
                           "label": "Hy4 flash（腾讯）",
-                          "value": "4.89T",
-                          "note": "环比 -16.3%"
+                          "value": "4.17T",
+                          "note": "环比 -14.7%"
                         }
                       ]
                     }
