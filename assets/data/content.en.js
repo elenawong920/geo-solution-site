@@ -6,7 +6,7 @@ window.SITE_DATA_EN = {
     "brand": "JD Technology",
     "title": "JD Technology GEO — Generative Engine Optimization",
     "version": "v1.0",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "updatedLabel": "Updated"
   },
   "footer": {
@@ -839,57 +839,57 @@ window.SITE_DATA_EN = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "As of 2026-12-26 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
+                      "note": "As of 2026-12-27 · Source: OpenRouter official weekly ranking · rolling 7-day window · Unit: T = trillion tokens per week.",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1214 (DeepSeek)",
-                          "value": "110T",
-                          "note": "MoM +2.8%"
+                          "value": "118T",
+                          "note": "MoM +7.3%"
                         },
                         {
                           "label": "DS V4.1 Flash 1017 (DeepSeek)",
-                          "value": "29.6T",
-                          "note": "MoM -5.7%"
-                        },
-                        {
-                          "label": "DS V4.1 Flash (DeepSeek)",
-                          "value": "10.7T",
-                          "note": "MoM -2.7%"
+                          "value": "29.1T",
+                          "note": "MoM -1.7%"
                         },
                         {
                           "label": "Hy4.1 flash * (Tencent)",
-                          "value": "9.64T",
+                          "value": "13.9T",
                           "note": "MoM "
                         },
                         {
+                          "label": "DS V4.1 Flash (DeepSeek)",
+                          "value": "10.4T",
+                          "note": "MoM -2.8%"
+                        },
+                        {
                           "label": "GPT-6 Luna (OpenAI)",
-                          "value": "7.39T",
-                          "note": "MoM +1.5%"
+                          "value": "7.69T",
+                          "note": "MoM +4.1%"
                         },
                         {
                           "label": "GLM 5.3 Flash (Zhipu)",
-                          "value": "6.54T",
-                          "note": "MoM -0.9%"
+                          "value": "6.52T",
+                          "note": "MoM -0.3%"
                         },
                         {
                           "label": "Muse Ember 1.1 (Meta)",
-                          "value": "6.48T",
-                          "note": "MoM +1.9%"
-                        },
-                        {
-                          "label": "Claude Opus 5.5 (Anthropic)",
-                          "value": "5.22T",
-                          "note": "MoM -10.8%"
+                          "value": "6.51T",
+                          "note": "MoM +0.5%"
                         },
                         {
                           "label": "Kimi K3.1 Pro (Moonshot AI)",
-                          "value": "5.16T",
-                          "note": "MoM +1.4%"
+                          "value": "5.2T",
+                          "note": "MoM +0.8%"
                         },
                         {
-                          "label": "Hy4 flash (Tencent)",
-                          "value": "4.17T",
-                          "note": "MoM -14.7%"
+                          "label": "Claude Opus 5.5 (Anthropic)",
+                          "value": "4.98T",
+                          "note": "MoM -4.6%"
+                        },
+                        {
+                          "label": "Nemotron 3.5 Super VL (free) (NVIDIA)",
+                          "value": "3.56T",
+                          "note": "MoM "
                         }
                       ]
                     }
