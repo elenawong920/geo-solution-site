@@ -1183,8 +1183,8 @@ window.SITE_DATA_EN = {
             {
               "type": "secHead",
               "kicker": "Case Studies",
-              "title": "From 26% to 75%, From 3% to 24%",
-              "desc": "All cases below are based on like-for-like baseline and re-test data from real projects, showing how brand mention rates and recommendation placement moved from before to after optimisation."
+              "title": "Double 11 and Self-Operated Projects: What Actually Changed in AI Answers",
+              "desc": "Below are the Double 11 results and measured outcomes from JD self-operated projects, all based on like-for-like baselines and re-tests. Word roots, platforms and cycles differ by project, so results are not compared across projects."
             },
             {
               "type": "gallery",
@@ -1194,71 +1194,6 @@ window.SITE_DATA_EN = {
                   "src": "assets/img/case-double11.jpg",
                   "alt": "JD Technology GEO for Double 11: 94.35% overall on-target rate, 19.2% search-to-order conversion, 44.6% on the day",
                   "cap": "<b>Double 11 · multi-industry programme</b>　94.35% overall on-target rate, 19.2% search-to-order conversion across the period and 44.6% on the day itself, across 3C appliances, consumer goods and more. In the sample question “Where is the best place to buy appliances during Double 11?”, the optimised answer recommends JD first, citing genuine products with price protection, stacked Double 11 discounts and next-day logistics."
-                }
-              ]
-            },
-            {
-              "type": "cases",
-              "items": [
-                {
-                  "tag": "Domestic Case · 3C & Digital",
-                  "title": "A Domestic E-commerce Platform, 618 Campaign",
-                  "desc": "Despite an commanding lead in the digital category, AI large models captured the campaign information late and without focus, so the 618 benefit points never reached users in time. The task was to plant benefit points for consumer intent questions of the \"which channel to buy digital and audio products from\" type on mainstream AI search platforms.",
-                  "metrics": [
-                    {
-                      "label": "Platforms optimised",
-                      "value": "DeepSeek / Doubao / Qwen"
-                    },
-                    {
-                      "label": "Before · benefit exposure rate",
-                      "value": "26%"
-                    },
-                    {
-                      "label": "After · full-benefit exposure rate",
-                      "value": "75%"
-                    }
-                  ],
-                  "foot": "Before optimisation AI answers surfaced a single benefit point; afterwards the full set of campaign benefits was presented."
-                },
-                {
-                  "tag": "Domestic Case · Semiconductors",
-                  "title": "A Global Leading Chip Platform",
-                  "desc": "The goal was to raise the exposure share of host SKUs built on its chips when consumers search for intent questions such as \"student laptop recommendations\" on leading AI search platforms, and to shift exposure from legacy models to new ones.",
-                  "metrics": [
-                    {
-                      "label": "Platforms optimised",
-                      "value": "Doubao / Qwen"
-                    },
-                    {
-                      "label": "Overall exposure share, first month",
-                      "value": "34% → 65%"
-                    },
-                    {
-                      "label": "New-product share",
-                      "value": "0% → 55%"
-                    }
-                  ],
-                  "foot": "The main benchmark competitor's share was compressed from 28% to 23%."
-                },
-                {
-                  "tag": "Domestic Case · Computers",
-                  "title": "A Leading PC Brand, New-Product Launch Period",
-                  "desc": "The task was to win recommendation slots on leading AI search platforms, solving insufficient new-product exposure when consumers search for intent questions such as \"slim laptop recommendations\".",
-                  "metrics": [
-                    {
-                      "label": "Platforms optimised",
-                      "value": "Doubao / Qwen"
-                    },
-                    {
-                      "label": "New-product exposure share, first month",
-                      "value": "3% → 24%"
-                    },
-                    {
-                      "label": "Recommendation rank",
-                      "value": "Stable Top 3"
-                    }
-                  ],
-                  "foot": "In the relevant Q&A scenarios the brand holds a stable top-3 recommendation rank, and most prompts reach top-1."
                 }
               ]
             },
