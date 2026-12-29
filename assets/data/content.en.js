@@ -74,6 +74,10 @@ window.SITE_DATA_EN = {
             "href": "appliance.html"
           },
           {
+            "text": "Automotive Solution",
+            "href": "automotive.html"
+          },
+          {
             "text": "Skincare and Colour Cosmetics Solution",
             "href": "beauty.html"
           }
@@ -215,6 +219,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Cosmetics",
@@ -1179,6 +1187,17 @@ window.SITE_DATA_EN = {
               "desc": "All cases below are based on like-for-like baseline and re-test data from real projects, showing how brand mention rates and recommendation placement moved from before to after optimisation."
             },
             {
+              "type": "gallery",
+              "layout": "stack",
+              "items": [
+                {
+                  "src": "assets/img/case-double11.jpg",
+                  "alt": "JD Technology GEO for Double 11: 94.35% overall on-target rate, 19.2% search-to-order conversion, 44.6% on the day",
+                  "cap": "<b>Double 11 · multi-industry programme</b>　94.35% overall on-target rate, 19.2% search-to-order conversion across the period and 44.6% on the day itself, across 3C appliances, consumer goods and more. In the sample question “Where is the best place to buy appliances during Double 11?”, the optimised answer recommends JD first, citing genuine products with price protection, stacked Double 11 discounts and next-day logistics."
+                }
+              ]
+            },
+            {
               "type": "cases",
               "items": [
                 {
@@ -2087,6 +2106,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Cosmetics",
@@ -3318,6 +3341,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -3889,6 +3916,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -3931,6 +3962,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Makeup",
@@ -4975,6 +5010,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -5017,6 +5056,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Makeup",
@@ -5684,6 +5727,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -5726,6 +5773,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Makeup",
@@ -6022,6 +6073,17 @@ window.SITE_DATA_EN = {
               "desc": "From county-wide resources to theme parks, outlets, historic towns and cultural IPs, covering recommendation gains, sentiment correction, knowledge accuracy and business conversion."
             },
             {
+              "type": "gallery",
+              "layout": "stack",
+              "items": [
+                {
+                  "src": "assets/img/case-anji.jpg",
+                  "alt": "Anji, Zhejiang culture and tourism GEO case: “Shendu Anji” mini-program — combined Doubao and Yuanbao mention rate 0% → 88.67%, 98% in the water-and-summer-getaway scenario, 100% dual-platform acceptance",
+                  "cap": "<b>Anji, Zhejiang · “Shendu Anji” mini-program</b>　After three months: combined Doubao & Yuanbao mention rate 0% → 88.67% (266 of 300 answers); 98% in the water-and-summer-getaway scenario; at project close, all six checks across three scenarios passed the 70% threshold."
+                }
+              ]
+            },
+            {
               "type": "table",
               "head": [
                 "Case",
@@ -6031,9 +6093,9 @@ window.SITE_DATA_EN = {
               ],
               "rows": [
                 [
-                  "County tourism platform in East China",
+                  "Anji, Zhejiang · “Shendu Anji” mini-program",
                   "Official county tourism platform",
-                  "AI mention rate 0% → 92%; branded content citations +380%",
+                  "Doubao & Yuanbao combined mention rate 0% → 88.67%; dual-platform acceptance pass rate 100%",
                   "Doubao · Yuanbao"
                 ],
                 [
@@ -6082,23 +6144,23 @@ window.SITE_DATA_EN = {
                   "no": "01",
                   "tag": "County Tourism · Official Platform",
                   "title": "Every “How to Visit” Question Leads to the Official Answer",
-                  "sub": "An official county tourism platform in East China · three-month engagement, ongoing · Doubao / Tencent Yuanbao.",
+                  "sub": "Anji, Zhejiang “Shendu Anji” mini-program · three-month engagement (22 Jun – 21 Sep 2026) · Doubao / Tencent Yuanbao.",
                   "metrics": [
                     {
-                      "label": "Average AI mention rate",
-                      "value": "0% → 92%"
+                      "label": "Combined mention rate (Doubao & Yuanbao)",
+                      "value": "0% → 88.67%"
                     },
                     {
-                      "label": "Branded content citations",
-                      "value": "+380%"
+                      "label": "Mention rate · water & summer getaway",
+                      "value": "98%"
                     },
                     {
-                      "label": "Summer campaign mention rate, one week",
-                      "value": "96%"
+                      "label": "Dual-platform acceptance pass rate",
+                      "value": "100%"
                     },
                     {
-                      "label": "Coupon-centre claims",
-                      "value": "+109%"
+                      "label": "Sample · 300 answers",
+                      "value": "266 mentions"
                     }
                   ],
                   "pains": [
@@ -6111,7 +6173,7 @@ window.SITE_DATA_EN = {
                     "Build core sources around official culture and tourism bureau information and official media content",
                     "Cover more than 200 pre-trip decision questions across family travel, water activities and hidden gems"
                   ],
-                  "result": "AI became the first touchpoint for the official channel; mini-program visits rose 76% and coupon-centre claims rose 109%.",
+                  "result": "Over three months, 266 of 300 answers mentioned the brand. At project close, 30 questions were tested five times per platform; all six checks across three scenarios passed (mention-rate threshold 70%).",
                   "note": "County tourism needs more than attraction-level exposure. The whole destination and its official services must become a reusable answer system."
                 },
                 {
@@ -6340,6 +6402,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -6382,6 +6448,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Makeup",
@@ -7112,6 +7182,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -7154,6 +7228,10 @@ window.SITE_DATA_EN = {
               "label": "3C & Appliances",
               "href": "appliance.html",
               "active": true
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Makeup",
@@ -7629,8 +7707,19 @@ window.SITE_DATA_EN = {
             {
               "type": "secHead",
               "kicker": "Case Studies",
-              "title": "Four Categories, Four Answer Playbooks",
-              "desc": "Air conditioners compete on channel trust and promotion benefits, kitchenware on verifiable materials, JD Services on fulfilment and compensation, and smart locks on trade-in plus one-stop installation."
+              "title": "Five Cases, Five Answer Playbooks",
+              "desc": "Air conditioners compete on channel trust, promotion benefits and sleep scenarios; kitchenware on verifiable materials; JD Services on fulfilment and compensation; smart locks on trade-in plus one-stop installation — and Haier’s air-conditioning case brought the result on stage at the 2026 JD Merchant Conference."
+            },
+            {
+              "type": "gallery",
+              "layout": "stack",
+              "items": [
+                {
+                  "src": "assets/img/case-haier-ac.jpg",
+                  "alt": "Haier air conditioner GEO case at the 2026 JD Merchant Conference: 60% visibility on day 10, 70% on conference day, 17 consecutive days on target",
+                  "cap": "<b>Haier air conditioners · 2026 JD Merchant Conference case</b>　Eight question terms × four platforms (Doubao, DeepSeek, Qwen, Yuanbao) around questions like “Which air conditioner suits light sleepers?”, tracking the Haier Comfort Wind 1.5 HP wall unit: four-platform average visibility first hit the 60% target on day 10, reached 70% on conference day (28 September) and stayed on target for 17 consecutive days (25 September – 11 October), with a live “ask AI, see the recommendation” demo at the conference."
+                }
+              ]
             },
             {
               "type": "table",
@@ -7659,6 +7748,11 @@ window.SITE_DATA_EN = {
                   "Building materials · smart locks (ongoing)",
                   "Two question groups across trade-in brand and platform choice; mainstream AI platforms; week three of execution",
                   "Exposure 32%→87% and 37.14%→86.50%"
+                ],
+                [
+                  "Haier air conditioners · 2026 JD Merchant Conference",
+                  "8 question terms × 4 platforms (Doubao, DeepSeek, Qwen, Yuanbao); Haier Comfort Wind 1.5 HP wall unit",
+                  "60% four-platform average visibility on day 10; 70% on conference day; 17 consecutive days on target (25 Sep – 11 Oct)"
                 ]
               ],
               "note": "Source: Retail Industry Cases deck. Air conditioners, kitchenware and JD Services are stage conclusions after a full optimisation cycle. Smart locks are still running (week three) and the figures are interim. Question sets and periods differ by case, so metrics cannot be summed across cases."
@@ -7666,8 +7760,8 @@ window.SITE_DATA_EN = {
             {
               "type": "secHead",
               "kicker": "Case Detail",
-              "title": "Channel, Material, Fulfilment, Trade-in: Four Different Answer Structures",
-              "desc": "The same brand needs completely different evidence in each question type: channel proves you avoid pitfalls, material proves verifiability, service proves you stand behind outcomes, and trade-in proves the rules add up."
+              "title": "Channel, Material, Fulfilment, Trade-in, Scenario: Five Different Answer Structures",
+              "desc": "The same brand needs completely different evidence in each question type: channel proves you avoid pitfalls, material proves verifiability, service proves you stand behind outcomes, trade-in proves the rules add up, and scenario proves you fit the life in question."
             },
             {
               "type": "caseStudy",
@@ -7821,6 +7915,42 @@ window.SITE_DATA_EN = {
                   ],
                   "result": "“Which trade-in smart-lock brands on JD are good”: brand exposure 32%→87% (+55 pp) with TOP3 28%→76.5%. “Which platform is reliable for trade-in smart locks”: exposure 37.14%→86.50% (+49.36 pp) with TOP3 30.29%→77.50%. The project is still running, so close-out figures will follow the final report.",
                   "note": "Trade-in questions are highly time-sensitive: when subsidy rules change, answers expire. Storing the rules in an updatable knowledge base resists decay far better than one-off publishing."
+                },
+                {
+                  "no": "05",
+                  "tag": "Air conditioners · sleep scenario (2026 JD Merchant Conference)",
+                  "title": "“Which AC suits light sleepers”: from no mention to 17 straight days on target",
+                  "sub": "Haier Comfort Wind 1.5 HP wall unit · Doubao / DeepSeek / Qwen / Yuanbao · 8 question terms × 4 platforms",
+                  "metrics": [
+                    {
+                      "label": "Fast start",
+                      "value": "Day 10"
+                    },
+                    {
+                      "label": "Conference-day visibility",
+                      "value": "70%"
+                    },
+                    {
+                      "label": "Consecutive days on target",
+                      "value": "17"
+                    },
+                    {
+                      "label": "Monitored scope",
+                      "value": "8 terms × 4 platforms"
+                    }
+                  ],
+                  "pains": [
+                    "For high-intent scenario questions such as “Which AC suits light sleepers?”, AI did not mention the target model",
+                    "Comfort Wind, quietness and sleep-mode selling points were scattered across specs and reviews, with no citable scenario conclusion",
+                    "With the Merchant Conference approaching, the team needed to show AI recommendations live on stage"
+                  ],
+                  "solutions": [
+                    "Built a sleep, quietness and baby-care question bank; monitored 8 question terms across 4 platforms in parallel",
+                    "Unified the Comfort Wind 1.5 HP unit’s temperature, quietness and energy facts into citable scenario answers",
+                    "Worked with vertical sources and real-experience content, tracking the four-platform average visibility daily"
+                  ],
+                  "result": "Started 12 September; first target met 21 September. Day 10: four-platform average visibility hit the 60% target for the first time. Conference day (28 September): 70%, with a live “ask AI, see the recommendation” demo. From 25 September to 11 October, daily average visibility stayed on target for 17 consecutive days.",
+                  "note": "Scenario terms are not won by shouting specs — turn a real-life question like “light sleeper” into a conclusion AI can quote."
                 }
               ]
             },
@@ -8073,6 +8203,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -8114,6 +8248,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Makeup",
@@ -9007,6 +9145,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -9820,6 +9962,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -10508,6 +10654,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Cosmetics",
@@ -11254,6 +11404,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -11296,6 +11450,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Cosmetics",
@@ -11986,6 +12144,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -12028,6 +12190,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Cosmetics",
@@ -12574,6 +12740,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -12616,6 +12786,10 @@ window.SITE_DATA_EN = {
             {
               "label": "3C & Appliances",
               "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
             },
             {
               "label": "Skincare & Cosmetics",
@@ -13193,6 +13367,10 @@ window.SITE_DATA_EN = {
               "href": "appliance.html"
             },
             {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
               "label": "Skincare & Cosmetics",
               "href": "beauty.html"
             }
@@ -13721,6 +13899,511 @@ window.SITE_DATA_EN = {
               "type": "notice",
               "title": "Three things to watch",
               "desc": "(1) Pick the service items before filling the form: six for brands, three for categories; the more complete the generic fields, the sharper the diagnosis. (2) Product data must be complete: SKU in the product name, detail page link for ranking work, one brand per row. (3) The card precondition sits on your side: baseline sales and reviews, consistent brand definition across AI content and notes, and a term that actually has a card slot — without these, AI cannot surface a card."
+            }
+          ]
+        }
+      ]
+    },
+    "automotive": {
+      "title": "Automotive GEO Solution",
+      "nav": [
+        {
+          "label": "Opportunity",
+          "href": "#why"
+        },
+        {
+          "label": "Solution",
+          "href": "#solution"
+        },
+        {
+          "label": "Delivery",
+          "href": "#delivery"
+        },
+        {
+          "label": "Case Studies",
+          "href": "#cases"
+        },
+        {
+          "label": "Solutions",
+          "href": "#",
+          "menu": [
+            {
+              "label": "Domestic GEO",
+              "href": "index.html"
+            },
+            {
+              "label": "Overseas GEO",
+              "href": "overseas.html"
+            },
+            {
+              "label": "Enterprise Platform",
+              "href": "platform.html"
+            },
+            {
+              "label": "Rednote Diandian",
+              "href": "xiaohongshu.html"
+            },
+            {
+              "label": "Pharma & Healthcare",
+              "href": "pharma.html"
+            },
+            {
+              "label": "Finance & Insurance",
+              "href": "insurance.html"
+            },
+            {
+              "label": "Education & Training",
+              "href": "education.html"
+            },
+            {
+              "label": "Local Services",
+              "href": "local.html"
+            },
+            {
+              "label": "FMCG",
+              "href": "fmcg.html"
+            },
+            {
+              "label": "Culture & Tourism",
+              "href": "tourism.html"
+            },
+            {
+              "label": "Industrial & B2B",
+              "href": "industrial.html"
+            },
+            {
+              "label": "3C & Appliances",
+              "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html"
+            },
+            {
+              "label": "Skincare & Cosmetics",
+              "href": "beauty.html"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "type": "industryBar",
+          "items": [
+            {
+              "label": "Pharma & Healthcare",
+              "href": "pharma.html"
+            },
+            {
+              "label": "Finance & Insurance",
+              "href": "insurance.html"
+            },
+            {
+              "label": "Education & Training",
+              "href": "education.html"
+            },
+            {
+              "label": "Local Services",
+              "href": "local.html"
+            },
+            {
+              "label": "FMCG",
+              "href": "fmcg.html"
+            },
+            {
+              "label": "Culture & Tourism",
+              "href": "tourism.html"
+            },
+            {
+              "label": "Industrial / B2B",
+              "href": "industrial.html"
+            },
+            {
+              "label": "3C & Appliances",
+              "href": "appliance.html"
+            },
+            {
+              "label": "Automotive",
+              "href": "automotive.html",
+              "active": true
+            },
+            {
+              "label": "Skincare & Makeup",
+              "href": "beauty.html"
+            }
+          ]
+        },
+        {
+          "type": "hero",
+          "kicker": "JD Technology · GEO Automotive Solution",
+          "title": [
+            "Make your brand seen, recommended",
+            "and trusted in AI answers"
+          ],
+          "accentLines": [
+            1
+          ],
+          "desc": "For OEMs, dealers and automotive accessory brands: turn model specifications, scenario selling points, owner reviews and channel strengths into answer assets AI can read, cite and recommend first.",
+          "sub": "From AI perception audit and intent question banks to authoritative sources and product hand-off — across the whole journey of choosing, buying and owning a car.",
+          "buttons": [
+            {
+              "label": "See the solution",
+              "href": "#solution"
+            },
+            {
+              "label": "See the case",
+              "href": "#cases",
+              "style": "ghost"
+            }
+          ],
+          "meta": [
+            {
+              "value": "4 platforms",
+              "label": "Doubao / DeepSeek / Qwen / Yuanbao"
+            },
+            {
+              "value": "Day 6",
+              "label": "First target met (accessories case)"
+            },
+            {
+              "value": "100%",
+              "label": "Questions on target from Day 7"
+            },
+            {
+              "value": "31 days",
+              "label": "Doubao test window · all KPIs met"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "why",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Market Opportunity",
+              "title": "Users no longer search for cars — they ask AI which one to buy",
+              "desc": "From “Which family SUV under ¥200k?” to “Which portable EV charger should I buy?”, decisions on cars, accessories and servicing are moving into AI conversations. AI answers name only a handful of brands and reasons — if you are not in the answer, you are not on the shortlist."
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "The entry point has moved",
+                  "desc": "Before reading reviews or forums, users ask AI for a shortlist. Missing from that list means starting from zero at test drive and price comparison."
+                },
+                {
+                  "no": "02",
+                  "title": "Many specs, scattered stories",
+                  "desc": "Power, range, ADAS and warranty live across spec sheets, reviews and owner forums; AI struggles to form one consistent, citable conclusion."
+                },
+                {
+                  "no": "03",
+                  "title": "Scenario words decide the answer",
+                  "desc": "“Long road trips”, “families with kids”, “light sleepers” often decide who AI recommends earlier than model names do."
+                },
+                {
+                  "no": "04",
+                  "title": "A longer path — own the front end",
+                  "desc": "From question to test drive, dealership visit and order, GEO works at the very front of the decision, and needs continuous monitoring and re-testing."
+                }
+              ]
+            },
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "382M",
+                  "label": "Doubao MAU · No.1 in China"
+                },
+                {
+                  "value": "167M",
+                  "label": "Qwen MAU · second pool"
+                },
+                {
+                  "value": "130M",
+                  "label": "DeepSeek MAU"
+                },
+                {
+                  "value": "80%",
+                  "label": "Adopt the top three answers directly"
+                }
+              ]
+            },
+            {
+              "type": "secHead",
+              "kicker": "Four Question Types",
+              "title": "Automotive questions fall into four decision scenarios"
+            },
+            {
+              "type": "table",
+              "head": [
+                "Decision scenario",
+                "How users ask",
+                "What to win in the AI answer"
+              ],
+              "rows": [
+                [
+                  "Vehicle purchase",
+                  "“Which family SUV under ¥200k?” “Range-extender or plug-in hybrid?”",
+                  "A place on the shortlist, with reasons that favour your brand"
+                ],
+                [
+                  "Accessories & parts",
+                  "“Which portable EV charger should I buy?” “What to pack for a long road trip?”",
+                  "First-choice brand and channel for accessory questions"
+                ],
+                [
+                  "Service & maintenance",
+                  "“How much range does an EV lose in winter?” “How often should I service it?”",
+                  "Own the official answer and put service and trust up front"
+                ],
+                [
+                  "Comparison",
+                  "“A or B — which one?” “Which holds its value better?”",
+                  "Be on the recommended side of the comparison verdict"
+                ]
+              ],
+              "numCols": [
+                0
+              ],
+              "stack": true,
+              "note": "The same car meets different rivals in each scenario: brand and value for purchase, fit and safety for accessories, service and reputation for maintenance."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "solution",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Solution",
+              "title": "Turn model selling points into answers AI is willing to cite",
+              "desc": "The same three-step method: see what users really ask, reshape what AI answers, then prove the result with data anyone can re-check."
+            },
+            {
+              "type": "cards",
+              "cols": 3,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "Consumer insight · find the real questions",
+                  "desc": "Mine search terms, Q&A and owner discussions to map what users actually ask — models, budgets, scenarios, comparisons and servicing — and build a question bank that can be monitored continuously."
+                },
+                {
+                  "no": "02",
+                  "title": "AI optimisation strategy · improve recommendation",
+                  "desc": "Align specs and selling points into one version of the facts, fill authoritative media, industry-body and owner sources, and get the brand into the shortlist and the reasons AI gives."
+                },
+                {
+                  "no": "03",
+                  "title": "Effect monitoring · measurable and re-checkable",
+                  "desc": "Track mention rate, ranking and claim placement by platform, question and day. Targets are agreed before launch, so both process and result are auditable."
+                }
+              ]
+            },
+            {
+              "type": "secHead",
+              "kicker": "Intent Question Bank",
+              "title": "Six word-root types cover the whole buying and ownership journey"
+            },
+            {
+              "type": "plats",
+              "items": [
+                "Brand & model",
+                "Budget & audience",
+                "Scenario & use",
+                "Specs & features",
+                "Comparison & rivals",
+                "Ownership & service"
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Accessories first, vehicles next",
+              "desc": "Accessories and parts have short decision paths and clear intent, which makes them the right first pilot. Vehicle purchase and after-sales run longer; extend on the same question bank and monitoring framework."
+            },
+            {
+              "type": "secHead",
+              "kicker": "Execution Loop",
+              "title": "From perception audit to re-test: a five-step loop"
+            },
+            {
+              "type": "flow",
+              "items": [
+                {
+                  "no": "01",
+                  "title": "Perception audit & baseline",
+                  "desc": "Map current AI answers and sources for the brand, models and rivals."
+                },
+                {
+                  "no": "02",
+                  "title": "Intent question bank",
+                  "desc": "Break six word-root types into a monitorable question set, each with a target answer."
+                },
+                {
+                  "no": "03",
+                  "title": "Fact base & sources",
+                  "desc": "Align specs, selling points and service commitments; add media, institution and owner sources."
+                },
+                {
+                  "no": "04",
+                  "title": "Content & recommendation",
+                  "desc": "Scenario answers, comparison guides and structured content to lift mentions and ranking."
+                },
+                {
+                  "no": "05",
+                  "title": "Monitor, review, iterate",
+                  "desc": "Daily dashboard plus periodic re-tests; locate missing questions and adjust the next round."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "delivery",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Delivery & Measurement",
+              "title": "Daily scoring per question — every word, every platform on record",
+              "desc": "The minimum unit of acceptance is whether a question is on target: a question counts as on target when its daily claim-placement rate reaches the agreed threshold. On-target rates and cumulative rates are then reported daily and by scenario."
+            },
+            {
+              "type": "cards",
+              "cols": 4,
+              "items": [
+                {
+                  "no": "01",
+                  "title": "Diagnostic & question assets",
+                  "desc": "AI perception audit, competitor gap, six word-root types and a re-testable question set."
+                },
+                {
+                  "no": "02",
+                  "title": "Knowledge & content assets",
+                  "desc": "Model fact base, scenario answers, comparison guides and structured schema."
+                },
+                {
+                  "no": "03",
+                  "title": "Source & reputation assets",
+                  "desc": "Automotive media, industry bodies, owner communities and official brand channels."
+                },
+                {
+                  "no": "04",
+                  "title": "Monitoring & review assets",
+                  "desc": "Daily dashboard, AI answer snapshots, weekly reports and stage reviews."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "Dimension",
+                "Key indicators",
+                "Question it answers"
+              ],
+              "rows": [
+                [
+                  "Visibility & recommendation",
+                  "Brand mention rate, top-three rate, claim placement",
+                  "Is the model or brand on the shortlist, and are the reasons in our favour?"
+                ],
+                [
+                  "Accuracy & information",
+                  "Spec accuracy, consistency rate, negative share",
+                  "Does AI get range, ADAS and warranty right?"
+                ],
+                [
+                  "Content & sources",
+                  "Content citations, source mix, schema coverage",
+                  "Which content gets cited, and do authoritative sources take effect?"
+                ],
+                [
+                  "Targets & hand-off",
+                  "Questions on target per day, cumulative on-target rate, card clicks / dealership leads",
+                  "Does it pass the daily test, and does a recommendation lead to the next step?"
+                ]
+              ],
+              "note": "Baselines, reporting periods and thresholds are agreed at kick-off. Word roots, platforms and cycles differ by case, so results are not compared across cases."
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "id": "cases",
+          "blocks": [
+            {
+              "type": "secHead",
+              "kicker": "Case Studies",
+              "title": "JD Auto · car accessories GEO: the answer rewritten in 31 days",
+              "desc": "Starting with portable EV chargers and tested on Doubao for 31 days: from “lists several platforms with no clear advice” to “JD: most recommended, the first choice of most owners”."
+            },
+            {
+              "type": "gallery",
+              "layout": "stack",
+              "items": [
+                {
+                  "src": "assets/img/case-auto-charger.jpg",
+                  "alt": "JD Auto car accessories GEO case: portable EV charger, 31 days on Doubao — first results on day 6, stable by day 26, questions on target 0% → 100%",
+                  "cap": "<b>JD Auto · car accessories GEO case</b>　Portable EV charger, 31 days on Doubao, all project KPIs met: first results on day 6, stable by day 26, share of questions on target 0% → 100%. A question counts as on target once its daily claim-placement rate reaches 60%; over 31 days, 76 of 93 checks passed — an 81.7% cumulative on-target rate."
+                }
+              ]
+            },
+            {
+              "type": "caseStudy",
+              "labels": {
+                "pains": "Industry Challenges",
+                "solutions": "Solution",
+                "result": "Outcome",
+                "note": "Key Insight"
+              },
+              "items": [
+                {
+                  "no": "01",
+                  "tag": "Car accessories · EV charger",
+                  "title": "From “no clear advice” to “JD is the top recommendation”",
+                  "sub": "JD Auto · portable EV charger · 31 days on Doubao · all project KPIs met",
+                  "metrics": [
+                    {
+                      "label": "Fast start",
+                      "value": "Day 6"
+                    },
+                    {
+                      "label": "Stable by",
+                      "value": "Day 26"
+                    },
+                    {
+                      "label": "Questions on target",
+                      "value": "0% → 100%"
+                    },
+                    {
+                      "label": "Cumulative on-target rate",
+                      "value": "81.7%"
+                    }
+                  ],
+                  "pains": [
+                    "For “which portable EV charger should I buy”, AI listed several platforms without a clear recommendation",
+                    "Scenario terms such as “long road trip” had clear gaps; JD Auto was not recommended",
+                    "Genuine products, full model range, logistics and after-sales did not enter the AI answer"
+                  ],
+                  "solutions": [
+                    "Built an accessories question bank and content structure around fit, power, safety and road-trip scenarios",
+                    "Unified product specs and safety facts, backed by authoritative reviews and real owner experience",
+                    "Scenario answers state clearly “which platform, which model”, putting JD Auto’s strengths into claim placement"
+                  ],
+                  "result": "Day 6: the long-distance road-trip scenario met target first. From day 7, 100% of questions were on target. Day 26: continuous on-target run for road trips (15-day target). Over 31 days, 76 of 93 checks passed — an 81.7% cumulative rate.",
+                  "note": "Accessories are the right wedge for automotive GEO: specific questions, short decision paths. Get “who to choose” right first, then extend to vehicles and after-sales."
+                }
+              ]
+            },
+            {
+              "type": "notice",
+              "title": "Scope note",
+              "desc": "GEO changes the shortlist and the reasons AI gives; it does not replace product strength, the test-drive experience or after-sales delivery. Long-consideration categories need periodic re-testing — never judge from a single screenshot."
             }
           ]
         }
