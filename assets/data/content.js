@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "brand": "京东科技",
     "title": "京东科技 GEO 生成式引擎优化",
     "version": "v1.0",
-    "updated": "2027-01-01",
+    "updated": "2027-01-02",
     "updatedLabel": "更新于"
   },
   "footer": {
@@ -847,57 +847,57 @@ window.SITE_DATA = {
                   "panels": [
                     {
                       "type": "bars",
-                      "note": "截至 2026-12-31 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
+                      "note": "截至 2027-01-01 · 来源：OpenRouter 官方周榜 · 滚动 7 天窗口 · 单位：T = 万亿 Token/周。",
                       "items": [
                         {
                           "label": "DS V4.1 Flash 1214（DeepSeek）",
-                          "value": "128T",
-                          "note": "环比 +2.4%"
+                          "value": "127T",
+                          "note": "环比 -0.8%"
                         },
                         {
                           "label": "DS V4.1 Flash 1017（DeepSeek）",
-                          "value": "26.2T",
-                          "note": "环比 -1.9%"
+                          "value": "26T",
+                          "note": "环比 -0.8%"
                         },
                         {
-                          "label": "Hy4.1 flash *（腾讯）",
-                          "value": "25.7T",
-                          "note": "环比 +3.2%"
+                          "label": "Hy4.1 flash（腾讯）",
+                          "value": "24.1T",
+                          "note": "环比 -6.2%"
                         },
                         {
                           "label": "DS V4.1 Flash（DeepSeek）",
-                          "value": "8.92T",
-                          "note": "环比 -3.7%"
+                          "value": "8.55T",
+                          "note": "环比 -4.1%"
                         },
                         {
                           "label": "GPT-6 Luna（OpenAI）",
-                          "value": "6.99T",
-                          "note": "环比 -1.0%"
+                          "value": "6.76T",
+                          "note": "环比 -3.3%"
                         },
                         {
                           "label": "GLM 5.3 Flash（智谱）",
-                          "value": "6.71T",
-                          "note": "环比 +3.9%"
+                          "value": "6.62T",
+                          "note": "环比 -1.3%"
                         },
                         {
                           "label": "Kimi K3.1 Pro（月之暗面）",
-                          "value": "5.7T",
-                          "note": "环比 -2.2%"
-                        },
-                        {
-                          "label": "Muse Ember 1.1（Meta）",
-                          "value": "5.22T",
-                          "note": "环比 -6.9%"
+                          "value": "5.64T",
+                          "note": "环比 -1.1%"
                         },
                         {
                           "label": "MiniMax M4（MiniMax）",
+                          "value": "5.32T",
+                          "note": "环比 +8.8%"
+                        },
+                        {
+                          "label": "Muse Ember 1.1（Meta）",
                           "value": "4.89T",
-                          "note": "环比 +11.6%"
+                          "note": "环比 -6.3%"
                         },
                         {
                           "label": "Claude Opus 5.5（Anthropic）",
-                          "value": "4.03T",
-                          "note": "环比 -0.5%"
+                          "value": "4.06T",
+                          "note": "环比 +0.7%"
                         }
                       ]
                     }
